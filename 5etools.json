@@ -1,0 +1,5540 @@
+{
+	"fileType": "5etools",
+	"siteVersion": "2.41.4",
+	"sync": {},
+	"async": {
+		"HOMEBREW_2_STORAGE_MIGRATION": 2,
+		"proficiencyDiceMode_bestiary.html": "bonus",
+		"listSaveManager_bestiary.html": {
+			"state": {
+				"activeId": "85425d68-d955-4f58-9b03-f4e0259baeba",
+				"isLoadAsCopy": false,
+				"saves": [
+					{
+						"id": "85425d68-d955-4f58-9b03-f4e0259baeba",
+						"entity": {
+							"saveId": "3aecf978-f57d-46e0-8b3f-9646cdc29b9c",
+							"manager_isSaved": false,
+							"manager_loader_isExpanded": false
+						}
+					}
+				]
+			}
+		},
+		"filterBoxState_bestiary.html": {
+			"box": {
+				"meta": {
+					"modeCombineFilters": "and",
+					"isSummaryHidden": false,
+					"isPrereleaseDefaultHidden": false,
+					"isBrewDefaultHidden": false
+				},
+				"minisHidden": {},
+				"combineAs": {}
+			},
+			"filters": {
+				"Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"AATM": 0,
+						"ABH": 0,
+						"AI": 0,
+						"AitFR-ISF": 0,
+						"AitFR-THP": 0,
+						"AitFR-DN": 0,
+						"AitFR-FCD": 0,
+						"AU": 0,
+						"AUD": 0,
+						"AWM": 0,
+						"BAM": 0,
+						"BGDIA": 0,
+						"BGG": 0,
+						"BMT": 0,
+						"CM": 0,
+						"CoA": 0,
+						"CoS": 0,
+						"CRCotN": 0,
+						"DC": 0,
+						"DIP": 0,
+						"DitLCoT": 0,
+						"DMG": 0,
+						"DoD": 0,
+						"DoSI": 0,
+						"DrDe-BD": 0,
+						"DSotDQ": 0,
+						"EFA": 0,
+						"EGW": 0,
+						"ERLW": 0,
+						"ESK": 0,
+						"FRAiF": 0,
+						"FTD": 0,
+						"GGR": 0,
+						"GoS": 0,
+						"GotSF": 0,
+						"HAT-TG": 0,
+						"HftT": 0,
+						"HoL": 0,
+						"HotB": 0,
+						"HotDQ": 0,
+						"IDRotF": 0,
+						"IMR": 0,
+						"JttRC": 0,
+						"KftGV": 0,
+						"KKW": 0,
+						"LFL": 0,
+						"LLK": 0,
+						"LMoP": 0,
+						"LoX": 0,
+						"LR": 0,
+						"LRDT": 0,
+						"MaBJoV": 0,
+						"MCV1SC": 0,
+						"MCV2DC": 0,
+						"MCV3MC": 0,
+						"MCV4EC": 0,
+						"MisMV1": 0,
+						"MFF": 0,
+						"MGELFT": 0,
+						"MM": 0,
+						"MPMM": 0,
+						"MPP": 0,
+						"MOT": 0,
+						"MTF": 0,
+						"NF": 0,
+						"NRH-TCMC": 0,
+						"NRH-AVitW": 0,
+						"NRH-ASS": 0,
+						"NRH-CoI": 0,
+						"NRH-TLT": 0,
+						"NRH-AWoL": 0,
+						"NRH-AT": 0,
+						"OotA": 0,
+						"OoW": 0,
+						"PaBTSO": 0,
+						"PSA": 0,
+						"PSD": 0,
+						"PSI": 0,
+						"PSK": 0,
+						"PSX": 0,
+						"PSZ": 0,
+						"PHB": 0,
+						"PotA": 0,
+						"QftIS": 0,
+						"RHW": 0,
+						"RMBRE": 0,
+						"RoT": 0,
+						"RtG": 0,
+						"SADS": 0,
+						"SCC": 0,
+						"SDW": 0,
+						"SKT": 0,
+						"SLW": 0,
+						"TCE": 0,
+						"TTP": 0,
+						"TftYP": 0,
+						"ToA": 0,
+						"ToFW": 0,
+						"VD": 0,
+						"VEoR": 0,
+						"VGM": 0,
+						"VRGR": 0,
+						"XGE": 0,
+						"WBtW": 0,
+						"WDH": 0,
+						"WDMM": 0,
+						"WttHC": 0,
+						"XDMG": 0,
+						"XMM": 0,
+						"XPHB": 0,
+						"SjA": 0,
+						"HFStCM": 0,
+						"SatO": 0,
+						"FFotR": 0,
+						"FS": 0,
+						"US": 0,
+						"DD": 0,
+						"ToR": 0,
+						"EFR": 0,
+						"FRHoF": 0,
+						"AZfyT": 0,
+						"TftYP-THSoT": 0,
+						"ToD": 0,
+						"TftYP-TFoF": 0,
+						"TftYP-TSC": 0,
+						"TftYP-AtG": 0,
+						"SCC-ARiR": 0,
+						"SCC-TMM": 0,
+						"TftYP-WPM": 0,
+						"XMtS": 0,
+						"SCC-CK": 0,
+						"SCC-HfMT": 0,
+						"TLK": 0,
+						"TftYP-DiT": 0,
+						"VNotEE": 0,
+						"TftYP-ToH": 0,
+						"UtHftLH": 0,
+						"AitFR-AVT": 0,
+						"LK": 0,
+						"DrDe": 0,
+						"DrDe-BtS": 0,
+						"DrDe-DotSC": 0,
+						"DrDe-ACfaS": 0,
+						"DrDe-SD": 0,
+						"BQDD": 0,
+						"DrDe-TFV": 0,
+						"DrDe-TDoN": 0,
+						"BQGT": 0,
+						"ScoEE": 0,
+						"DrDe-TWoO": 0,
+						"DrDe-FWtVC": 0,
+						"HBTD": 0,
+						"DrDe-DaS": 0,
+						"PL": 0,
+						"RWG": 0,
+						"SoS": 0,
+						"ICC": 0,
+						"WoW": 0,
+						"DDE": 0
+					},
+					"nestsHidden": {}
+				},
+				"Challenge Rating": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 36,
+						"curMin": 0,
+						"curMax": 36
+					}
+				},
+				"Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"aberration": 0,
+						"beast": 0,
+						"celestial": 0,
+						"construct": 0,
+						"dragon": 0,
+						"elemental": 0,
+						"fey": 0,
+						"fiend": 0,
+						"giant": 0,
+						"humanoid": 0,
+						"monstrosity": 0,
+						"ooze": 0,
+						"plant": 0,
+						"undead": 0,
+						"vehicle": 0,
+						"special": 0
+					},
+					"nestsHidden": {}
+				},
+				"Tag": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"devil": 0,
+						"wizard": 0,
+						"half-elf": 0,
+						"elf": 0,
+						"dragonborn": 0,
+						"human": 0,
+						"drow elf": 0,
+						"shapechanger": 0,
+						"halfling": 0,
+						"goblinoid": 0,
+						"dinosaur": 0,
+						"demon": 0,
+						"cleric": 0,
+						"gith": 0,
+						"warlock": 0,
+						"druid": 0,
+						"swarm": 0,
+						"lizardfolk": 0,
+						"kenku": 0,
+						"tortle": 0,
+						"tiefling": 0,
+						"bard": 0,
+						"titan": 0,
+						"sorcerer": 0,
+						"paladin": 0,
+						"minotaur": 0,
+						"medusa": 0,
+						"yugoloth": 0,
+						"moonstone": 0,
+						"grippli": 0,
+						"tabaxi": 0,
+						"dwarf": 0,
+						"mountain dwarf": 0,
+						"any race": 0,
+						"genasi": 0,
+						"water genasi": 0,
+						"mongrelfolk": 0,
+						"dusk elf": 0,
+						"orc": 0,
+						"goliath": 0,
+						"gnome": 0,
+						"ranger": 0,
+						"goblin": 0,
+						"firbolg": 0,
+						"drow": 0,
+						"monk": 0,
+						"ogre": 0,
+						"healer": 0,
+						"mage": 0,
+						"half-orc": 0,
+						"hill dwarf": 0,
+						"kender": 0,
+						"rock gnome": 0,
+						"gnoll": 0,
+						"khoravar": 0,
+						"kobold": 0,
+						"wood elf": 0,
+						"sahuagin": 0,
+						"changeling": 0,
+						"stout halfling": 0,
+						"kalashtar": 0,
+						"shifter": 0,
+						"warforged": 0,
+						"genie": 0,
+						"lycanthrope": 0,
+						"gem": 0,
+						"metallic": 0,
+						"chromatic": 0,
+						"angel": 0,
+						"simic hybrid": 0,
+						"kraul": 0,
+						"merfolk": 0,
+						"bullywug": 0,
+						"triton": 0,
+						"locathah": 0,
+						"cloud giant": 0,
+						"high elf": 0,
+						"half-dragon": 0,
+						"half-black dragon": 0,
+						"aarakocra": 0,
+						"grimlock": 0,
+						"kuo-toa": 0,
+						"quaggoth": 0,
+						"thri-kreen": 0,
+						"troglodyte": 0,
+						"yuan-ti": 0,
+						"mind flayer": 0,
+						"cattle": 0,
+						"beholder": 0,
+						"inevitable": 0,
+						"hill giant": 0,
+						"leonin": 0,
+						"derro": 0,
+						"meazel": 0,
+						"nagpa": 0,
+						"deep gnome": 0,
+						"damaran human": 0,
+						"young gem": 0,
+						"fire genasi": 0,
+						"shield dwarf": 0,
+						"earth genasi": 0,
+						"vampire": 0,
+						"archfey": 0,
+						"illuskan human": 0,
+						"chondathan human": 0,
+						"turami human": 0,
+						"tethyrian human": 0,
+						"strongheart halfling": 0,
+						"shou human": 0,
+						"saurial": 0,
+						"grung": 0,
+						"fire giant": 0,
+						"firenewt": 0,
+						"frost giant": 0,
+						"stone giant": 0,
+						"storm giant": 0,
+						"xvart": 0,
+						"harengon": 0,
+						"hag": 0,
+						"shadar-kai": 0,
+						"mulan human": 0,
+						"lightfoot halfling": 0,
+						"lava child": 0,
+						"duergar dwarf": 0,
+						"shapeshifter": 0,
+						"adult chromatic": 0,
+						"unicorn": 0,
+						"blindheim": 0,
+						"dire corby": 0,
+						"jermlaine": 0,
+						"death knight": 0,
+						"nerubian": 0,
+						"lich": 0,
+						"satyr": 0,
+						"murloc": 0,
+						"naga": 0,
+						"barbarian": 0
+					},
+					"nestsHidden": {}
+				},
+				"Sidekick Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"expert": 0,
+						"spellcaster": 0,
+						"warrior": 0
+					},
+					"nestsHidden": {}
+				},
+				"Sidekick Tag": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"mage": 0,
+						"attacker": 0,
+						"healer": 0,
+						"defender": 0
+					},
+					"nestsHidden": {}
+				},
+				"Group": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Metallic Dragon": 0,
+						"Animated Objects": 0,
+						"Lycanthropes": 0,
+						"Dinosaurs": 0,
+						"Nymph": 0,
+						"Hags": 0,
+						"Angels": 0,
+						"Chromatic Dragon": 0,
+						"Homunculi": 0,
+						"Quori": 0,
+						"Gem Dragon": 0,
+						"Sphinxes": 0,
+						"Genies": 0,
+						"Incarnation of Nature": 0,
+						"Beholders": 0,
+						"Modrons": 0,
+						"Star Spawn Emissary": 0,
+						"Ulmist Inquisitor": 0,
+						"Relentless Killer": 0,
+						"Zombie": 0,
+						"Devils": 0,
+						"Demons": 0,
+						"Goblinoids": 0,
+						"Chromatic Dragons": 0,
+						"Metallic Dragons": 0,
+						"Yugoloths": 0,
+						"Titans": 0
+					},
+					"nestsHidden": {}
+				},
+				"Environment": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"arctic": 0,
+						"coastal": 0,
+						"desert": 0,
+						"forest": 0,
+						"grassland": 0,
+						"hill": 0,
+						"mountain": 0,
+						"swamp": 0,
+						"underdark": 0,
+						"underwater": 0,
+						"urban": 0,
+						"planar, nine hells": 0,
+						"none": 0,
+						"any": 0,
+						"planar, abyss": 0,
+						"planar, feywild": 0,
+						"planar, shadowfell": 0,
+						"planar, air": 0,
+						"planar, beastlands": 0,
+						"planar, acheron": 0,
+						"planar, carceri": 0,
+						"planar, gehenna": 0,
+						"planar, hades": 0,
+						"planar, pandemonium": 0,
+						"planar, fire": 0,
+						"planar, limbo": 0,
+						"planar, earth": 0,
+						"planar, arborea": 0,
+						"planar, arcadia": 0,
+						"planar, bytopia": 0,
+						"planar, elysium": 0,
+						"planar, mount celestia": 0,
+						"planar, ysgard": 0,
+						"planar, water": 0,
+						"planar, elemental chaos": 0,
+						"planar, astral": 0,
+						"planar, mechanus": 0,
+						"planar, ethereal": 0,
+						"planar, twisting nether": 0,
+						"planar, emerald dream": 0
+					},
+					"nestsHidden": {}
+				},
+				"Damage": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Vulnerability": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0,
+						"fire (Conditional)": 0,
+						"slashing (Conditional)": 0,
+						"piercing (Conditional)": 0,
+						"bludgeoning (Conditional)": 0
+					},
+					"nestsHidden": {}
+				},
+				"Resistance": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0,
+						"bludgeoning (Conditional)": 0,
+						"piercing (Conditional)": 0,
+						"slashing (Conditional)": 0,
+						"fire (Conditional)": 0,
+						"necrotic (Conditional)": 0,
+						"radiant (Conditional)": 0,
+						"Other": 0,
+						"acid (Conditional)": 0,
+						"cold (Conditional)": 0,
+						"lightning (Conditional)": 0,
+						"poison (Conditional)": 0,
+						"force (Conditional)": 0,
+						"psychic (Conditional)": 0,
+						"thunder (Conditional)": 0
+					},
+					"nestsHidden": {}
+				},
+				"Immunity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0,
+						"bludgeoning (Conditional)": 0,
+						"piercing (Conditional)": 0,
+						"slashing (Conditional)": 0,
+						"Other": 0,
+						"fire (Conditional)": 0
+					},
+					"nestsHidden": {}
+				},
+				"Condition Immunity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"blinded": 0,
+						"charmed": 0,
+						"deafened": 0,
+						"exhaustion": 0,
+						"frightened": 0,
+						"grappled": 0,
+						"incapacitated": 0,
+						"invisible": 0,
+						"paralyzed": 0,
+						"petrified": 0,
+						"poisoned": 0,
+						"prone": 0,
+						"restrained": 0,
+						"stunned": 0,
+						"unconscious": 0,
+						"disease": 0
+					},
+					"nestsHidden": {}
+				},
+				"Traits": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Aggressive": 0,
+						"Ambusher": 0,
+						"Amorphous": 0,
+						"Amphibious": 0,
+						"Antimagic Susceptibility": 0,
+						"Brute": 0,
+						"Charge": 0,
+						"Damage Absorption": 0,
+						"Death Burst": 0,
+						"Devil's Sight": 0,
+						"False Appearance": 0,
+						"Fey Ancestry": 0,
+						"Flyby": 0,
+						"Hold Breath": 0,
+						"Illumination": 0,
+						"Immutable Form": 0,
+						"Incorporeal Movement": 0,
+						"Keen Senses": 0,
+						"Legendary Resistances": 0,
+						"Light Sensitivity": 0,
+						"Magic Resistance": 0,
+						"Magic Weapons": 0,
+						"Pack Tactics": 0,
+						"Pounce": 0,
+						"Rampage": 0,
+						"Reckless": 0,
+						"Regeneration": 0,
+						"Rejuvenation": 0,
+						"Shapechanger": 0,
+						"Siege Monster": 0,
+						"Sneak Attack": 0,
+						"Spider Climb": 0,
+						"Sunlight Sensitivity": 0,
+						"Sure-Footed": 0,
+						"Tunneler": 0,
+						"Turn Immunity": 0,
+						"Turn Resistance": 0,
+						"Undead Fortitude": 0,
+						"Water Breathing": 0,
+						"Web Sense": 0,
+						"Web Walker": 0,
+						"Unusual Nature": 0,
+						"Mimicry": 0,
+						"Camouflage": 0,
+						"Beast of Burden": 0,
+						"Ethereal Sight": 0,
+						"Spell Immunity": 0,
+						"Tree Stride": 0
+					},
+					"nestsHidden": {}
+				},
+				"Actions & Reactions": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Frightful Presence": 0,
+						"Multiattack": 0,
+						"Parry": 0,
+						"Swallow": 0,
+						"Teleport": 0,
+						"Tentacles": 0,
+						"Breath Weapon": 0,
+						"Shapechanger": 0
+					},
+					"nestsHidden": {}
+				},
+				"Miscellaneous": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Familiar": 0,
+						"AOE": 0,
+						"CUR": 0,
+						"DIS": 0,
+						"HPR": 0,
+						"MW": 0,
+						"RW": 0,
+						"MA": 0,
+						"RA": 0,
+						"MLW": 0,
+						"RNG": 0,
+						"RCH": 0,
+						"THW": 0,
+						"Bonus Actions": 0,
+						"Lair Actions": 0,
+						"Legendary": 0,
+						"Mythic": 0,
+						"Adventure NPC": 0,
+						"Spellcaster": 0,
+						"Spellcaster, Strength": 0,
+						"Spellcaster, Dexterity": 0,
+						"Spellcaster, Constitution": 0,
+						"Spellcaster, Intelligence": 0,
+						"Spellcaster, Wisdom": 0,
+						"Spellcaster, Charisma": 0,
+						"Regional Effects": 0,
+						"Reactions": 0,
+						"Reprinted": 0,
+						"Swarm": 0,
+						"Has Variants": 0,
+						"Modified Copy": 0,
+						"Has Alternate Token": 0,
+						"Has Info": 0,
+						"Has Images": 0,
+						"Has Token": 0,
+						"Has Recharge": 0,
+						"Legacy": 0,
+						"AC from Item(s)": 0,
+						"AC from Natural Armor": 0,
+						"AC from Unarmored Defense": 0,
+						"Summoned by Spell": 0,
+						"Summoned by Class": 0,
+						"Reduced Threat": 0,
+						"Has Gear": 0,
+						"Has Equipment": 0,
+						"Has Custom/Unofficial Token": 0,
+						"Has Token Credit": 0,
+						"Named Creature": 0,
+						"Has Flavours": 0,
+						"SRD 5.1": 0,
+						"Has Pronunciation Audio": 0,
+						"Basic Rules (5e/2014)": 0,
+						"SRD 5.2": 0,
+						"Basic Rules (5.5e/2024)": 0
+					},
+					"nestsHidden": {}
+				},
+				"Spellcasting Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"F": 0,
+						"I": 0,
+						"P": 0,
+						"S": 0,
+						"O": 0,
+						"CA": 0,
+						"CB": 0,
+						"CC": 0,
+						"CD": 0,
+						"CP": 0,
+						"CR": 0,
+						"CS": 0,
+						"CL": 0,
+						"CW": 0
+					},
+					"nestsHidden": {}
+				},
+				"Spell Slot Level": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 9,
+						"curMin": 1,
+						"curMax": 9
+					}
+				},
+				"Size": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"T": 0,
+						"S": 0,
+						"M": 0,
+						"L": 0,
+						"H": 0,
+						"G": 0,
+						"V": 0
+					},
+					"nestsHidden": {}
+				},
+				"Speed": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 400,
+						"curMin": 0,
+						"curMax": 400
+					}
+				},
+				"Speed Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"walk": 0,
+						"burrow": 0,
+						"climb": 0,
+						"fly": 0,
+						"swim": 0,
+						"hover": 0
+					},
+					"nestsHidden": {}
+				},
+				"Speeds": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Walk": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 5,
+						"max": 400,
+						"curMin": 5,
+						"curMax": 400
+					}
+				},
+				"Burrow": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 5,
+						"max": 60,
+						"curMin": 5,
+						"curMax": 60
+					}
+				},
+				"Climb": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 5,
+						"max": 200,
+						"curMin": 5,
+						"curMax": 200
+					}
+				},
+				"Fly": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 5,
+						"max": 150,
+						"curMin": 5,
+						"curMax": 150
+					}
+				},
+				"Swim": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 10,
+						"max": 120,
+						"curMin": 10,
+						"curMax": 120
+					}
+				},
+				"Alignment": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"L": 0,
+						"NX": 0,
+						"C": 0,
+						"G": 0,
+						"NY": 0,
+						"E": 0,
+						"N": 0,
+						"U": 0,
+						"A": 0,
+						"No Alignment": 0
+					},
+					"nestsHidden": {}
+				},
+				"Saves": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"str": 0,
+						"dex": 0,
+						"con": 0,
+						"int": 0,
+						"wis": 0,
+						"cha": 0
+					},
+					"nestsHidden": {}
+				},
+				"Skills": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"athletics": 0,
+						"acrobatics": 0,
+						"sleight of hand": 0,
+						"stealth": 0,
+						"arcana": 0,
+						"history": 0,
+						"investigation": 0,
+						"nature": 0,
+						"religion": 0,
+						"animal handling": 0,
+						"insight": 0,
+						"medicine": 0,
+						"perception": 0,
+						"survival": 0,
+						"deception": 0,
+						"intimidation": 0,
+						"performance": 0,
+						"persuasion": 0
+					},
+					"nestsHidden": {}
+				},
+				"Senses": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"B": 0,
+						"D": 0,
+						"SD": 0,
+						"T": 0,
+						"U": 0
+					},
+					"nestsHidden": {}
+				},
+				"Passive Perception": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 5,
+						"max": 36,
+						"curMin": 5,
+						"curMax": 36
+					}
+				},
+				"Languages": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"AB": 0,
+						"XX": 0,
+						"X": 0,
+						"AQ": 0,
+						"AU": 0,
+						"CS": 0,
+						"CE": 0,
+						"C": 0,
+						"CSL": 0,
+						"DS": 0,
+						"DR": 0,
+						"DU": 0,
+						"D": 0,
+						"E": 0,
+						"GI": 0,
+						"GTH": 0,
+						"G": 0,
+						"GO": 0,
+						"H": 0,
+						"IG": 0,
+						"I": 0,
+						"LF": 0,
+						"O": 0,
+						"OTH": 0,
+						"P": 0,
+						"S": 0,
+						"TP": 0,
+						"T": 0,
+						"TC": 0,
+						"U": 0,
+						"None": 0
+					},
+					"nestsHidden": {}
+				},
+				"Damage Inflicted": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Damage Inflicted by Traits/Actions": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"A": 0,
+						"B": 0,
+						"C": 0,
+						"F": 0,
+						"O": 0,
+						"L": 0,
+						"N": 0,
+						"P": 0,
+						"I": 0,
+						"Y": 0,
+						"R": 0,
+						"S": 0,
+						"T": 0
+					},
+					"nestsHidden": {}
+				},
+				"Damage Inflicted by Lair Actions/Regional Effects": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"A": 0,
+						"B": 0,
+						"C": 0,
+						"F": 0,
+						"O": 0,
+						"L": 0,
+						"N": 0,
+						"P": 0,
+						"I": 0,
+						"Y": 0,
+						"R": 0,
+						"S": 0,
+						"T": 0
+					},
+					"nestsHidden": {}
+				},
+				"Damage Inflicted by Spells": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"A": 0,
+						"B": 0,
+						"C": 0,
+						"F": 0,
+						"O": 0,
+						"L": 0,
+						"N": 0,
+						"P": 0,
+						"I": 0,
+						"Y": 0,
+						"R": 0,
+						"S": 0,
+						"T": 0
+					},
+					"nestsHidden": {}
+				},
+				"Conditions Inflicted": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Conditions Inflicted by Traits/Actions": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"blinded": 0,
+						"charmed": 0,
+						"deafened": 0,
+						"exhaustion": 0,
+						"frightened": 0,
+						"grappled": 0,
+						"incapacitated": 0,
+						"invisible": 0,
+						"paralyzed": 0,
+						"petrified": 0,
+						"poisoned": 0,
+						"prone": 0,
+						"restrained": 0,
+						"stunned": 0,
+						"unconscious": 0
+					},
+					"nestsHidden": {}
+				},
+				"Conditions Inflicted by Lair Actions/Regional Effects": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"blinded": 0,
+						"charmed": 0,
+						"deafened": 0,
+						"exhaustion": 0,
+						"frightened": 0,
+						"grappled": 0,
+						"incapacitated": 0,
+						"invisible": 0,
+						"paralyzed": 0,
+						"petrified": 0,
+						"poisoned": 0,
+						"prone": 0,
+						"restrained": 0,
+						"stunned": 0,
+						"unconscious": 0
+					},
+					"nestsHidden": {}
+				},
+				"Conditions Inflicted by Spells": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"blinded": 0,
+						"charmed": 0,
+						"deafened": 0,
+						"exhaustion": 0,
+						"frightened": 0,
+						"grappled": 0,
+						"incapacitated": 0,
+						"invisible": 0,
+						"paralyzed": 0,
+						"petrified": 0,
+						"poisoned": 0,
+						"prone": 0,
+						"restrained": 0,
+						"stunned": 0,
+						"unconscious": 0
+					},
+					"nestsHidden": {}
+				},
+				"Saving Throw Required": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Saving Throws Required by Traits/Actions": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"strength": 0,
+						"dexterity": 0,
+						"constitution": 0,
+						"intelligence": 0,
+						"wisdom": 0,
+						"charisma": 0
+					},
+					"nestsHidden": {}
+				},
+				"Saving Throws Required by Lair Actions/Regional Effects": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"strength": 0,
+						"dexterity": 0,
+						"constitution": 0,
+						"intelligence": 0,
+						"wisdom": 0,
+						"charisma": 0
+					},
+					"nestsHidden": {}
+				},
+				"Saving Throws Required by Spells": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"strength": 0,
+						"dexterity": 0,
+						"constitution": 0,
+						"intelligence": 0,
+						"wisdom": 0,
+						"charisma": 0
+					},
+					"nestsHidden": {}
+				},
+				"Dragon Age": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"wyrmling": 0,
+						"young": 0,
+						"adult": 0,
+						"ancient": 0,
+						"greatwyrm": 0,
+						"aspect": 0
+					},
+					"nestsHidden": {}
+				},
+				"Dragon Casting Color": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"black": 0,
+						"blue": 0,
+						"brass": 0,
+						"bronze": 0,
+						"copper": 0,
+						"deep": 0,
+						"gold": 0,
+						"green": 0,
+						"red": 0,
+						"silver": 0,
+						"white": 0,
+						"spirit": 0
+					},
+					"nestsHidden": {}
+				},
+				"Armor Class": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 25,
+						"curMin": 0,
+						"curMax": 25
+					}
+				},
+				"Average Hit Points": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 725,
+						"curMin": 0,
+						"curMax": 725
+					}
+				},
+				"Ability Scores": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Strength": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 30,
+						"curMin": 1,
+						"curMax": 30
+					}
+				},
+				"Dexterity": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 30,
+						"curMin": 1,
+						"curMax": 30
+					}
+				},
+				"Constitution": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 30,
+						"curMin": 1,
+						"curMax": 30
+					}
+				},
+				"Intelligence": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 30,
+						"curMin": 1,
+						"curMax": 30
+					}
+				},
+				"Wisdom": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 30,
+						"curMin": 1,
+						"curMax": 30
+					}
+				},
+				"Charisma": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 30,
+						"curMin": 1,
+						"curMax": 30
+					}
+				},
+				"Spells Known": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"detect magic": 0,
+						"detect thoughts": 0,
+						"dimension door": 0,
+						"modify memory": 0,
+						"dispel magic": 0,
+						"fireball": 0,
+						"mage hand": 0,
+						"prestidigitation": 0,
+						"wall of fire": 0,
+						"scrying": 0,
+						"compulsion": 0,
+						"augury": 0,
+						"message": 0,
+						"vicious mockery": 0,
+						"charm person": 0,
+						"heroism": 0,
+						"illusory script": 0,
+						"sleep": 0,
+						"unseen servant": 0,
+						"cloud of daggers": 0,
+						"invisibility": 0,
+						"command": 0,
+						"compelled duel": 0,
+						"cure wounds": 0,
+						"wrathful smite": 0,
+						"aid": 0,
+						"branding smite": 0,
+						"lesser restoration": 0,
+						"warding bond": 0,
+						"zone of truth": 0,
+						"fire bolt": 0,
+						"light": 0,
+						"mage armor": 0,
+						"distort value": 0,
+						"gift of gab": 0,
+						"suggestion": 0,
+						"fast friends": 0,
+						"lightning bolt": 0,
+						"greater invisibility": 0,
+						"cone of cold": 0,
+						"friends": 0,
+						"minor illusion": 0,
+						"disguise self": 0,
+						"jim's magic missile": 0,
+						"jim's glowing coin": 0,
+						"incite greed": 0,
+						"conjure minor elementals": 0,
+						"polymorph": 0,
+						"mislead": 0,
+						"dancing lights": 0,
+						"darkness": 0,
+						"faerie fire": 0,
+						"chill touch": 0,
+						"eldritch blast": 0,
+						"mending": 0,
+						"thorn whip": 0,
+						"dissonant whispers": 0,
+						"fly": 0,
+						"hex": 0,
+						"misty step": 0,
+						"sending": 0,
+						"shatter": 0,
+						"alarm": 0,
+						"animal friendship": 0,
+						"hunter's mark": 0,
+						"pass without trace": 0,
+						"spike growth": 0,
+						"conjure animals": 0,
+						"guidance": 0,
+						"sacred flame": 0,
+						"spare the dying": 0,
+						"thaumaturgy": 0,
+						"bless": 0,
+						"divine favor": 0,
+						"shield of faith": 0,
+						"enhance ability": 0,
+						"hold person": 0,
+						"magic weapon": 0,
+						"silence": 0,
+						"spiritual weapon": 0,
+						"beacon of hope": 0,
+						"crusader's mantle": 0,
+						"mass healing word": 0,
+						"spirit guardians": 0,
+						"death ward": 0,
+						"freedom of movement": 0,
+						"locate creature": 0,
+						"stoneskin": 0,
+						"dispel evil and good": 0,
+						"flame strike": 0,
+						"hold monster": 0,
+						"greater restoration": 0,
+						"legend lore": 0,
+						"acid splash": 0,
+						"poison spray": 0,
+						"shocking grasp": 0,
+						"magic missile": 0,
+						"blindness/deafness": 0,
+						"scorching ray": 0,
+						"bane": 0,
+						"guiding bolt": 0,
+						"sanctuary": 0,
+						"darkvision": 0,
+						"druidcraft": 0,
+						"produce flame": 0,
+						"entangle": 0,
+						"thunderwave": 0,
+						"flame blade": 0,
+						"moonbeam": 0,
+						"call lightning": 0,
+						"plant growth": 0,
+						"blight": 0,
+						"arcane lock": 0,
+						"nondetection": 0,
+						"otiluke's resilient sphere": 0,
+						"mind blank": 0,
+						"teleport": 0,
+						"globe of invulnerability": 0,
+						"counterspell": 0,
+						"fear": 0,
+						"find familiar": 0,
+						"incendiary cloud": 0,
+						"plane shift": 0,
+						"shield": 0,
+						"mind spike": 0,
+						"foresight": 0,
+						"telepathy": 0,
+						"geas": 0,
+						"dominate person": 0,
+						"ice storm": 0,
+						"creation": 0,
+						"major image": 0,
+						"nystul's magic aura": 0,
+						"seeming": 0,
+						"mirage arcane": 0,
+						"weird": 0,
+						"hypnotic pattern": 0,
+						"mirror image": 0,
+						"speak with dead": 0,
+						"circle of death": 0,
+						"create undead": 0,
+						"jallarzi's storm of radiance": 0,
+						"befuddlement": 0,
+						"disintegrate": 0,
+						"alter self": 0,
+						"knock": 0,
+						"reverse gravity": 0,
+						"gaseous form": 0,
+						"slow": 0,
+						"silent image": 0,
+						"contact other plane": 0,
+						"control weather": 0,
+						"imprisonment": 0,
+						"telekinesis": 0,
+						"move earth": 0,
+						"passwall": 0,
+						"wall of stone": 0,
+						"wall of force": 0,
+						"finger of death": 0,
+						"animate dead": 0,
+						"power word kill": 0,
+						"project image": 0,
+						"demiplane": 0,
+						"chain lightning": 0,
+						"sunburst": 0,
+						"calm emotions": 0,
+						"revivify": 0,
+						"speak with plants": 0,
+						"divination": 0,
+						"word of recall": 0,
+						"resistance": 0,
+						"tongues": 0,
+						"dominate monster": 0,
+						"forcecage": 0,
+						"arms of hadar": 0,
+						"tenser's floating disk": 0,
+						"spider climb": 0,
+						"stinking cloud": 0,
+						"phantasmal force": 0,
+						"mass suggestion": 0,
+						"levitate": 0,
+						"wish": 0,
+						"detect evil and good": 0,
+						"blade barrier": 0,
+						"raise dead": 0,
+						"meteor swarm": 0,
+						"identify": 0,
+						"banishment": 0,
+						"fire shield": 0,
+						"time stop": 0,
+						"protection from evil and good": 0,
+						"heal": 0,
+						"shapechange": 0,
+						"gate": 0,
+						"harm": 0,
+						"wind walk": 0,
+						"false life": 0,
+						"inflict wounds": 0,
+						"ray of sickness": 0,
+						"gentle repose": 0,
+						"ray of enfeeblement": 0,
+						"magic circle": 0,
+						"vampiric touch": 0,
+						"antilife shell": 0,
+						"cloudkill": 0,
+						"contagion": 0,
+						"true seeing": 0,
+						"divine word": 0,
+						"regenerate": 0,
+						"hellish rebuke": 0,
+						"burning hands": 0,
+						"tasha's hideous laughter": 0,
+						"confusion": 0,
+						"enthrall": 0,
+						"hallucinatory terrain": 0,
+						"otto's irresistible dance": 0,
+						"fog cloud": 0,
+						"dream": 0,
+						"create or destroy water": 0,
+						"speak with animals": 0,
+						"commune with nature": 0,
+						"stone shape": 0,
+						"meld into stone": 0,
+						"control water": 0,
+						"heat metal": 0,
+						"bestow curse": 0,
+						"crown of madness": 0,
+						"goodberry": 0,
+						"transport via plants": 0,
+						"mass cure wounds": 0,
+						"guardian of faith": 0,
+						"insect plague": 0,
+						"witch bolt": 0,
+						"glyph of warding": 0,
+						"shillelagh": 0,
+						"longstrider": 0,
+						"animal messenger": 0,
+						"barkskin": 0,
+						"fire storm": 0,
+						"comprehend languages": 0,
+						"locate object": 0,
+						"drawmij's instant summons": 0,
+						"planar binding": 0,
+						"see invisibility": 0,
+						"clairvoyance": 0,
+						"ray of frost": 0,
+						"web": 0,
+						"evard's black tentacles": 0,
+						"conjure elemental": 0,
+						"enlarge/reduce": 0,
+						"programmed illusion": 0,
+						"power word stun": 0,
+						"purify food and drink": 0,
+						"create food and water": 0,
+						"protection from poison": 0,
+						"find the path": 0,
+						"earthquake": 0,
+						"phantom steed": 0,
+						"remove curse": 0,
+						"thunderous smite": 0,
+						"blinding smite": 0,
+						"staggering smite": 0,
+						"gust of wind": 0,
+						"animate objects": 0,
+						"commune": 0,
+						"mordenkainen's faithful hound": 0,
+						"bigby's hand": 0,
+						"mordenkainen's magnificent mansion": 0,
+						"water breathing": 0,
+						"protection from energy": 0,
+						"flaming sphere": 0,
+						"arcane eye": 0,
+						"healing word": 0,
+						"synaptic static": 0,
+						"elementalism": 0,
+						"jump": 0,
+						"feather fall": 0,
+						"antimagic field": 0,
+						"sleet storm": 0,
+						"armor of agathys": 0,
+						"hunger of hadar": 0,
+						"find steed": 0,
+						"eyebite": 0,
+						"blur": 0,
+						"prismatic spray": 0,
+						"maze": 0,
+						"chromatic orb": 0,
+						"banishing smite": 0,
+						"destructive wave": 0,
+						"expeditious retreat": 0,
+						"haste": 0,
+						"daylight": 0,
+						"forbiddance": 0,
+						"planar ally": 0,
+						"sequester": 0,
+						"summon fiend": 0,
+						"clone": 0,
+						"simulacrum": 0,
+						"beast sense": 0,
+						"blink": 0,
+						"etherealness": 0,
+						"grease": 0,
+						"wall of ice": 0,
+						"grasping vine": 0,
+						"wall of thorns": 0,
+						"melf's acid arrow": 0,
+						"dominate beast": 0,
+						"giant insect": 0,
+						"ensnaring strike": 0,
+						"encode thoughts": 0,
+						"rary's telepathic bond": 0,
+						"fabricate": 0,
+						"prismatic wall": 0,
+						"blade ward": 0,
+						"conjure fey": 0,
+						"shape water": 0,
+						"color spray": 0,
+						"magic mouth": 0,
+						"detect poison and disease": 0,
+						"prayer of healing": 0,
+						"water walk": 0,
+						"wind wall": 0,
+						"awaken": 0,
+						"leomund's tiny hut": 0,
+						"resurrection": 0,
+						"heroes' feast": 0,
+						"phantasmal killer": 0,
+						"searing smite": 0,
+						"elemental weapon": 0,
+						"feeblemind": 0,
+						"tree stride": 0,
+						"arcane gate": 0,
+						"locate animals or plants": 0,
+						"continual flame": 0,
+						"symbol": 0,
+						"holy aura": 0,
+						"true strike": 0,
+						"teleportation circle": 0,
+						"gust": 0,
+						"dust devil": 0,
+						"storm sphere": 0,
+						"mold earth": 0,
+						"earth tremor": 0,
+						"ice knife": 0,
+						"control flames": 0,
+						"create bonfire": 0,
+						"tidal wave": 0,
+						"immolation": 0,
+						"maximilian's earthen grasp": 0,
+						"erupting earth": 0,
+						"storm of vengeance": 0,
+						"feign death": 0,
+						"mordenkainen's sword": 0,
+						"conjure woodland beings": 0,
+						"cordon of arrows": 0,
+						"rope trick": 0,
+						"flesh to stone": 0,
+						"sunbeam": 0,
+						"animal shapes": 0,
+						"delayed blast fireball": 0,
+						"true resurrection": 0,
+						"true polymorph": 0,
+						"vitriolic sphere": 0,
+						"charm monster": 0,
+						"guards and wards": 0,
+						"thunder step": 0,
+						"mass heal": 0,
+						"hallow": 0,
+						"aura of purity": 0,
+						"astral projection": 0,
+						"hail of thorns": 0,
+						"flame arrows": 0,
+						"absorb elements": 0,
+						"frostbite": 0,
+						"thunderclap": 0,
+						"watery sphere": 0,
+						"maelstrom": 0,
+						"otiluke's freezing sphere": 0,
+						"contingency": 0,
+						"abi-dalzim's horrid wilting": 0,
+						"chaos bolt": 0,
+						"enervation": 0,
+						"mental prison": 0,
+						"steel wind strike": 0
+					},
+					"nestsHidden": {}
+				},
+				"Treasure": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"arcana": 0,
+						"armaments": 0,
+						"implements": 0,
+						"relics": 0,
+						"individual": 0,
+						"any": 0
+					},
+					"nestsHidden": {}
+				},
+				"Equipment": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"orb|xphb": 0,
+						"light crossbow|phb": 0,
+						"longsword|phb": 0,
+						"chain shirt": 0,
+						"greatsword|phb": 0,
+						"whip|phb": 0,
+						"plate armor": 0,
+						"dagger|phb": 0,
+						"wand of wonder": 0,
+						"sickle|phb": 0,
+						"studded leather armor": 0,
+						"robe of stars": 0,
+						"longbow|phb": 0,
+						"hand crossbow|phb": 0,
+						"maul|phb": 0,
+						"shortsword|phb": 0,
+						"warhammer|phb": 0,
+						"chain mail": 0,
+						"shield": 0,
+						"breastplate": 0,
+						"+1 shortsword|dmg": 0,
+						"rapier|phb": 0,
+						"+1 studded leather armor": 0,
+						"leather armor": 0,
+						"staff|xphb": 0,
+						"crystal|xphb": 0,
+						"sling|xphb": 0,
+						"dagger|xphb": 0,
+						"heavy crossbow|xphb": 0,
+						"rod|xphb": 0,
+						"flail|xphb": 0,
+						"javelin|xphb": 0,
+						"plate armor|xphb": 0,
+						"shield|xphb": 0,
+						"trident|xphb": 0,
+						"component pouch|xphb": 0,
+						"scimitar|phb": 0,
+						"elven chain": 0,
+						"half plate armor": 0,
+						"morningstar|phb": 0,
+						"greatclub|phb": 0,
+						"musket|dmg": 0,
+						"javelin|phb": 0,
+						"pistol|dmg": 0,
+						"spear|phb": 0,
+						"trident|phb": 0,
+						"talarith": 0,
+						"heavy crossbow|phb": 0,
+						"fane-eater|bgdia": 0,
+						"obsidian flint dragon plate": 0,
+						"fane-eater": 0,
+						"mace|phb": 0,
+						"silvered pike|phb": 0,
+						"hellfire warhammer|bgdia": 0,
+						"club|phb": 0,
+						"matalotok|bgdia": 0,
+						"+1 maul|dmg": 0,
+						"+2 leather armor": 0,
+						"gauntlets of flaming fury": 0,
+						"belt of fire giant strength": 0,
+						"soul coin": 0,
+						"+1 longsword|dmg": 0,
+						"battleaxe|phb": 0,
+						"hide armor": 0,
+						"greataxe|phb": 0,
+						"scale mail": 0,
+						"glaive|phb": 0,
+						"winged boots": 0,
+						"sending stones": 0,
+						"+2 longsword": 0,
+						"shortbow|phb": 0,
+						"staff of striking": 0,
+						"dart|phb": 0,
+						"quarterstaff|phb": 0,
+						"halberd|phb": 0,
+						"+1 handaxe|dmg": 0,
+						"+1 rapier|dmg": 0,
+						"silvered shortsword|phb": 0,
+						"potion of greater healing": 0,
+						"holy water (flask)": 0,
+						"splint armor": 0,
+						"ring of warmth": 0,
+						"hat of disguise": 0,
+						"ring of mind shielding": 0,
+						"spell scroll (5th level)": 0,
+						"+2 greatsword|dmg": 0,
+						"+2 greatsword": 0,
+						"ruidium warhammer|crcotn": 0,
+						"mariner's armor": 0,
+						"ruidium dagger|crcotn": 0,
+						"ring of swimming": 0,
+						"ruidium shortsword|crcotn": 0,
+						"gloves of swimming and climbing": 0,
+						"staff of the adder": 0,
+						"sling|phb": 0,
+						"greatclub|xphb": 0,
+						"breastplate barding": 0,
+						"lance|phb": 0,
+						"pike|phb": 0,
+						"gem of seeing": 0,
+						"hoopak|dsotdq": 0,
+						"leather armor|xphb": 0,
+						"pistol|xphb": 0,
+						"shortsword|xphb": 0,
+						"studded leather armor|xphb": 0,
+						"chain mail|xphb": 0,
+						"mace|xphb": 0,
+						"tinker's tools|xphb": 0,
+						"chain shirt|xphb": 0,
+						"breastplate|xphb": 0,
+						"wand|xphb": 0,
+						"quarterstaff|xphb": 0,
+						"longsword|xphb": 0,
+						"spear|xphb": 0,
+						"longbow|xphb": 0,
+						"scimitar|xphb": 0,
+						"holy symbol|xphb": 0,
+						"ring of obscuring": 0,
+						"flail|phb": 0,
+						"rapier|xphb": 0,
+						"greataxe|xphb": 0,
+						"handaxe|xphb": 0,
+						"greatsword|xphb": 0,
+						"handaxe|phb": 0,
+						"spies' murmur": 0,
+						"light hammer|phb": 0,
+						"disguise kit|xphb": 0,
+						"light crossbow|xphb": 0,
+						"spell scroll (1st level)": 0,
+						"staff of fire": 0,
+						"black dragon mask": 0,
+						"hazirawn": 0,
+						"insignia of claws": 0,
+						"+1 scale mail": 0,
+						"wand of winter": 0,
+						"staff of frost": 0,
+						"laser pistol|dmg": 0,
+						"bracers of defense": 0,
+						"wand of magic missiles": 0,
+						"war pick|phb": 0,
+						"robes": 0,
+						"spell scroll (2nd level)": 0,
+						"potion of hill giant strength": 0,
+						"dimensional shackles": 0,
+						"spider staff": 0,
+						"net|phb": 0,
+						"ring mail": 0,
+						"tentacle rod": 0,
+						"wand of orcus|dmg": 0,
+						"wand of orcus": 0,
+						"mind lash|vgm": 0,
+						"hooked shortspear|oota": 0,
+						"light repeating crossbow|oota": 0,
+						"+2 warhammer|dmg": 0,
+						"gauntlets of ogre power|dmg": 0,
+						"dwarven plate": 0,
+						"boots of speed": 0,
+						"+1 flail|dmg": 0,
+						"piwafwi (cloak of elvenkind)": 0,
+						"+3 scale mail": 0,
+						"scimitar of speed": 0,
+						"dagger": 0,
+						"purple worm poison": 0,
+						"staff of defense": 0,
+						"windvane|pota": 0,
+						"ring of cold resistance": 0,
+						"potion of frost giant strength": 0,
+						"+1 dagger|dmg": 0,
+						"drown|pota": 0,
+						"ironfang|pota": 0,
+						"tinderstrike|pota": 0,
+						"heretic|qftis": 0,
+						"heretic": 0,
+						"ring of fire resistance": 0,
+						"viol|xphb": 0,
+						"silvered longsword|xdmg": 0,
+						"+1 longsword|xdmg": 0,
+						"hand crossbow|xphb": 0,
+						"pike|xphb": 0,
+						"shortbow|xphb": 0,
+						"hunting rifle|xdmg": 0,
+						"blue dragon mask": 0,
+						"mask of the dragon queen": 0,
+						"potion of invulnerability": 0,
+						"ring of lightning resistance": 0,
+						"+1 greataxe|dmg": 0,
+						"gurt's greataxe|skt": 0,
+						"+3 plate armor": 0,
+						"wand of fireballs": 0,
+						"wand of lightning bolts": 0,
+						"bag of holding": 0,
+						"robe of serpents": 0,
+						"+2 greataxe": 0,
+						"arrow-catching shield": 0,
+						"ring of protection": 0,
+						"staff of swarming insects": 0,
+						"spellbook": 0,
+						"shatterspike": 0,
+						"staff of the forgotten one": 0,
+						"talisman of the sphere": 0,
+						"sphere of annihilation": 0,
+						"bookmark|toa": 0,
+						"ring of winter": 0,
+						"bookmark": 0,
+						"ring of animal influence": 0,
+						"cape of the mountebank": 0,
+						"flame tongue longsword|dmg": 0,
+						"flame tongue longsword": 0,
+						"amulet of the black skull": 0,
+						"staff of power": 0,
+						"crown of lies": 0,
+						"robe of the archmagi": 0,
+						"+2 dagger": 0,
+						"robe of scintillating colors": 0,
+						"necklace of fireballs": 0,
+						"circlet of blasting": 0,
+						"nepenthe|vrgr": 0,
+						"+1 longsword": 0,
+						"amulet of the planes": 0,
+						"+1 quarterstaff|dmg": 0,
+						"+1 quarterstaff": 0,
+						"witchlight vane": 0,
+						"witchlight watch": 0,
+						"+1 leather armor": 0,
+						"boots of levitation": 0,
+						"eldritch staff|wbtw": 0,
+						"eldritch staff": 0,
+						"steel|wbtw": 0,
+						"steel": 0,
+						"dread helm": 0,
+						"potion of invisibility": 0,
+						"ring of feather falling": 0,
+						"wand of magic detection": 0,
+						"greatsword of sharpness": 0,
+						"boots of striding and springing": 0,
+						"ring of spell turning": 0,
+						"badge of the watch": 0,
+						"+3 rapier|dmg": 0,
+						"+3 leather armor": 0,
+						"bracer of flying daggers": 0,
+						"cloak of invisibility": 0,
+						"knave's eye patch": 0,
+						"ring of truth telling": 0,
+						"+3 rapier": 0,
+						"portable hole": 0,
+						"wand of web": 0,
+						"feather of diatryma summoning": 0,
+						"elemental gem": 0,
+						"teleporter ring": 0,
+						"azuredge|wdh": 0,
+						"azuredge": 0,
+						"ring of regeneration": 0,
+						"+1 dagger": 0,
+						"eyescratch": 0,
+						"figurine of wondrous power, silver raven": 0,
+						"blackstaff": 0,
+						"glamoured studded leather": 0,
+						"rod of rulership": 0,
+						"ring of invisibility": 0,
+						"ring of force resistance": 0,
+						"oversized longbow|wdh": 0,
+						"amulet of proof against detection and location": 0,
+						"robe of eyes": 0,
+						"blast scepter": 0,
+						"cloak of elvenkind": 0,
+						"potion of fire resistance": 0,
+						"nine lives stealer": 0,
+						"dwarven thrower|dmg": 0,
+						"mithral plate armor": 0,
+						"club|xphb": 0,
+						"pipes of pestilence|wtthc": 0,
+						"hide armor|xphb": 0,
+						"morningstar|xphb": 0,
+						"light hammer|xphb": 0,
+						"sickle|xphb": 0,
+						"splint armor|xphb": 0,
+						"battleaxe|xphb": 0,
+						"half plate armor|xphb": 0,
+						"thieves' tools|xphb": 0,
+						"warhammer|xphb": 0,
+						"orb": 0,
+						"light crossbow": 0,
+						"longsword": 0,
+						"greatsword": 0,
+						"whip": 0,
+						"sickle": 0,
+						"longbow": 0,
+						"hand crossbow": 0,
+						"maul": 0,
+						"shortsword": 0,
+						"warhammer": 0,
+						"+1 shortsword": 0,
+						"rapier": 0,
+						"staff": 0,
+						"crystal": 0,
+						"sling": 0,
+						"heavy crossbow": 0,
+						"rod": 0,
+						"flail": 0,
+						"javelin": 0,
+						"trident": 0,
+						"component pouch": 0,
+						"scimitar": 0,
+						"morningstar": 0,
+						"greatclub": 0,
+						"musket": 0,
+						"pistol": 0,
+						"spear": 0,
+						"mace": 0,
+						"silvered pike": 0,
+						"hellfire warhammer": 0,
+						"club": 0,
+						"matalotok": 0,
+						"+1 maul": 0,
+						"battleaxe": 0,
+						"greataxe": 0,
+						"glaive": 0,
+						"shortbow": 0,
+						"dart": 0,
+						"quarterstaff": 0,
+						"halberd": 0,
+						"+1 handaxe": 0,
+						"+1 rapier": 0,
+						"silvered shortsword": 0,
+						"ruidium warhammer": 0,
+						"ruidium dagger": 0,
+						"ruidium shortsword": 0,
+						"lance": 0,
+						"pike": 0,
+						"hoopak": 0,
+						"tinker's tools": 0,
+						"wand": 0,
+						"holy symbol": 0,
+						"handaxe": 0,
+						"light hammer": 0,
+						"disguise kit": 0,
+						"laser pistol": 0,
+						"war pick": 0,
+						"net": 0,
+						"mind lash": 0,
+						"hooked shortspear": 0,
+						"light repeating crossbow": 0,
+						"+2 warhammer": 0,
+						"gauntlets of ogre power": 0,
+						"+1 flail": 0,
+						"windvane": 0,
+						"drown": 0,
+						"ironfang": 0,
+						"tinderstrike": 0,
+						"viol": 0,
+						"silvered longsword": 0,
+						"hunting rifle": 0,
+						"+1 greataxe": 0,
+						"gurt's greataxe": 0,
+						"nepenthe": 0,
+						"oversized longbow": 0,
+						"dwarven thrower": 0,
+						"pipes of pestilence": 0,
+						"thieves' tools": 0,
+						"ranseur of torture": 0,
+						"wrought-iron tower": 0,
+						"scourge of shadow": 0,
+						"+2 shield": 0,
+						"ring of resistance": 0,
+						"crystal ball": 0,
+						"ruinblade": 0,
+						"plate armor of fire resistance": 0,
+						"thessaltoxin": 0,
+						"polymorph blade": 0,
+						"gambler's blade longsword": 0,
+						"deck of several things": 0,
+						"blade of the medusa": 0,
+						"wave": 0,
+						"+2 plate armor": 0,
+						"cloak of protection": 0,
+						"cloak of the manta ray": 0,
+						"rod of lordly might": 0,
+						"flame tongue": 0,
+						"+3 greataxe": 0,
+						"quiver of ehlonna": 0,
+						"blowgun": 0,
+						"+1 shield": 0,
+						"belt of giant strength": 0,
+						"+3 mace": 0,
+						"sun blade": 0,
+						"moonblade": 0,
+						"nightbringer": 0,
+						"+2 rod of the pact keeper": 0,
+						"ashbringer": 0,
+						"shalamayne": 0,
+						"serpent venom": 0,
+						"frostmourne": 0,
+						"helm of domination": 0,
+						"sulfuras, hand of ragnaros": 0
+					},
+					"nestsHidden": {}
+				}
+			}
+		},
+		"filterBoxState_classes.html": {
+			"box": {
+				"meta": {
+					"modeCombineFilters": "and",
+					"isSummaryHidden": true,
+					"isPrereleaseDefaultHidden": false,
+					"isBrewDefaultHidden": false
+				},
+				"minisHidden": {},
+				"combineAs": {}
+			},
+			"filters": {
+				"Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"TCE": 1,
+						"ERLW": 1,
+						"EFA": 1,
+						"RHW": 1,
+						"PHB": 1,
+						"SCAG": 1,
+						"XGE": 1,
+						"BGG": 1,
+						"XPHB": 1,
+						"MOT": 1,
+						"VRGR": 1,
+						"FRHoF": 1,
+						"DMG": 1,
+						"PSA": 0,
+						"GGR": 1,
+						"AU": 1,
+						"EGW": 1,
+						"FTD": 1,
+						"UATheMysticClass": 0,
+						"PSK": 0,
+						"DSotDQ": 1
+					},
+					"nestsHidden": {}
+				},
+				"Primary Ability": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"str": 0,
+						"dex": 0,
+						"con": 0,
+						"int": 0,
+						"wis": 0,
+						"cha": 0
+					},
+					"nestsHidden": {}
+				},
+				"Miscellaneous": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Reprinted": 0,
+						"Sidekick": 0,
+						"Legacy": 0,
+						"Has Info": 0,
+						"Has Images": 0,
+						"Modified Copy": 0,
+						"SRD 5.1": 0,
+						"SRD 5.2": 0,
+						"Basic Rules (5.5e/2024)": 0,
+						"Basic Rules (5e/2014)": 0
+					},
+					"nestsHidden": {}
+				},
+				"Feature Level": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 1,
+						"max": 20,
+						"curMin": 1,
+						"curMax": 20
+					}
+				},
+				"Other/Text Options": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"isDisplayClassIfSubclassActive": false,
+						"isClassFeatureVariant": true
+					}
+				}
+			}
+		},
+		"filterBoxState_rewards.html": {
+			"box": {
+				"meta": {
+					"modeCombineFilters": "and",
+					"isSummaryHidden": false,
+					"isPrereleaseDefaultHidden": false,
+					"isBrewDefaultHidden": false
+				},
+				"minisHidden": {},
+				"combineAs": {}
+			},
+			"filters": {
+				"Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"VRGR": 1,
+						"XDMG": 1,
+						"MOT": 1,
+						"GGR": 1,
+						"RHW": 1,
+						"BMT": 1,
+						"PaBTSO": 1,
+						"DMG": 1,
+						"IDRotF": 1,
+						"DrDe": 1,
+						"BGDIA": 1,
+						"BAM": 1,
+						"EFA": 1,
+						"ToA": 1,
+						"VNotEE": 1,
+						"CM": 1,
+						"DIP": 1,
+						"HFStCM": 0,
+						"ToR": 1,
+						"CoS": 1,
+						"FTD": 1,
+						"DSotDQ": 1,
+						"ToFW": 1,
+						"CRCotN": 1,
+						"MTF": 1,
+						"AU": 1
+					},
+					"nestsHidden": {}
+				},
+				"Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Blessing": 0,
+						"Boon": 0,
+						"Charm": 1,
+						"Curse": 0,
+						"Piety Trait": 0,
+						"Draconic Gift": 0,
+						"Fragment of Suffering": 0,
+						"Inhabitation": 0,
+						"Other": 0
+					},
+					"nestsHidden": {}
+				},
+				"Rarity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"unknown": 0,
+						"common": 0,
+						"uncommon": 0,
+						"rare": 0,
+						"very rare": 0,
+						"legendary": 0,
+						"artifact": 0
+					},
+					"nestsHidden": {}
+				},
+				"Benefits": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Spellcasting": 0
+					},
+					"nestsHidden": {}
+				},
+				"Miscellaneous": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Legacy": 0,
+						"Has Images": 0,
+						"Has Info": 0,
+						"Reprinted": 2
+					},
+					"nestsHidden": {}
+				}
+			}
+		},
+		"filterBoxState_spells.html": {
+			"box": {
+				"meta": {
+					"modeCombineFilters": "and",
+					"isSummaryHidden": false,
+					"isPrereleaseDefaultHidden": false,
+					"isBrewDefaultHidden": false
+				},
+				"minisHidden": {},
+				"combineAs": {}
+			},
+			"filters": {
+				"Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"AAG": 1,
+						"AI": 1,
+						"AitFR-AVT": 0,
+						"AU": 1,
+						"BMT": 1,
+						"EFA": 1,
+						"EGW": 1,
+						"FTD": 1,
+						"FRHoF": 1,
+						"GGR": 1,
+						"IDRotF": 1,
+						"LLK": 0,
+						"PHB": 1,
+						"SatO": 1,
+						"SCC": 1,
+						"TCE": 1,
+						"XGE": 1,
+						"XPHB": 1,
+						"LoX": 1,
+						"OoW": 1,
+						"AZfyT": 0,
+						"ToA": 1,
+						"RMR": 1,
+						"PotA": 1,
+						"TftYP-DiT": 1,
+						"CM": 1,
+						"CoA": 0,
+						"CoS": 1,
+						"DSotDQ": 1,
+						"JttRC": 1,
+						"KftGV": 1,
+						"OotA": 1,
+						"QftIS": 1,
+						"SCC-TMM": 1,
+						"SKT": 1,
+						"SLW": 1,
+						"TftYP-TFoF": 1,
+						"TLK": 0,
+						"WDH": 1,
+						"WDMM": 1,
+						"BGDIA": 1,
+						"CRCotN": 1,
+						"GoS": 1,
+						"RoT": 1,
+						"ToR": 1,
+						"WBtW": 1,
+						"LRDT": 1,
+						"ToFW": 1,
+						"US": 1,
+						"DC": 1,
+						"HotDQ": 1,
+						"VEoR": 1,
+						"DitLCoT": 1,
+						"TftYP-ToH": 1,
+						"HoL": 1,
+						"IMR": 0,
+						"RtG": 0,
+						"SCC-CK": 1,
+						"SCC-HfMT": 1,
+						"SDW": 1,
+						"SjA": 0,
+						"TftYP-THSoT": 1,
+						"TftYP-TSC": 1,
+						"TTP": 0,
+						"LMoP": 1,
+						"PaBTSO": 1,
+						"AitFR-THP": 0,
+						"DIP": 1,
+						"TftYP-AtG": 1,
+						"AitFR-ISF": 0,
+						"LR": 0,
+						"SCC-ARiR": 1,
+						"TftYP-WPM": 1,
+						"DoSI": 1,
+						"EFR": 1,
+						"FS": 1,
+						"KKW": 1,
+						"RMBRE": 1,
+						"HFStCM": 0,
+						"LK": 0,
+						"VNotEE": 1,
+						"XMtS": 0,
+						"DD": 1,
+						"AitFR-DN": 0,
+						"NRH-TLT": 0,
+						"MOT": 1,
+						"AitFR-FCD": 0,
+						"SCAG": 1,
+						"EEPC": 1,
+						"ERLW": 1,
+						"VGM": 1,
+						"UtHftLH": 0,
+						"DrDe-BD": 1,
+						"DrDe-TWoO": 1,
+						"DrDe-TDoN": 1,
+						"FRAiF": 1,
+						"DrDe-TFV": 1,
+						"BQGT": 0,
+						"DrDe-BtS": 1,
+						"DrDe-ACfaS": 1,
+						"DrDe-SD": 1,
+						"FFotR": 1,
+						"HotB": 1,
+						"DrDe-DotSC": 1,
+						"DrDe-FWtVC": 1,
+						"DrDe-DaS": 1,
+						"WoW": 1
+					},
+					"nestsHidden": {}
+				},
+				"Level": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"0": 0,
+						"1": 0,
+						"2": 0,
+						"3": 0,
+						"4": 0,
+						"5": 0,
+						"6": 0,
+						"7": 0,
+						"8": 0,
+						"9": 0
+					},
+					"nestsHidden": {}
+				},
+				"Classes": {
+					"meta": {
+						"isVariantSplit": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "or"
+					}
+				},
+				"Class": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Druid": 0,
+						"Ranger": 0,
+						"Sorcerer": 0,
+						"Wizard": 1,
+						"Artificer": 0,
+						"Bard": 0,
+						"Warlock": 0,
+						"Cleric": 0,
+						"Paladin": 0,
+						"Monk": 0,
+						"Demon Hunter": 0,
+						"Evoker": 0,
+						"Hunter": 0,
+						"Mage": 0,
+						"Priest": 0,
+						"Death Knight": 0
+					},
+					"nestsHidden": {}
+				},
+				"Subclass": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Bard: Lore": 0,
+						"Fighter: Eldritch Knight": 0,
+						"Monk: Mystic Arts": 0,
+						"Rogue: Arcane Trickster": 0,
+						"Wizard: Conjurer": 0,
+						"Wizard: Transmuter": 0,
+						"Wizard: Illusionist": 0,
+						"Sorcerer: Divine Soul": 0,
+						"Wizard: Enchanter": 0,
+						"Wizard: Evoker": 0,
+						"Cleric: Arcana": 0,
+						"Wizard: Abjurer": 0,
+						"Wizard: Necromancer": 0,
+						"Wizard: Diviner": 0,
+						"Wizard: Chronurgy": 0,
+						"Wizard: Graviturgy": 0,
+						"Cleric: Death": 0,
+						"Cleric: Solidarity (PSA)": 0,
+						"Cleric: Peace": 0,
+						"Sorcerer: Clockwork Soul": 0,
+						"Paladin: Watchers": 0,
+						"Sorcerer: Lunar": 0,
+						"Druid: Moon": 0,
+						"Cleric: Nature": 0,
+						"Druid: Spores": 0,
+						"Paladin: Oathbreaker": 0,
+						"Cleric: Forge": 0,
+						"Cleric: Grave": 0,
+						"Warlock: Undead": 0,
+						"Cleric: Knowledge": 0,
+						"Cleric: Knowledge (PSA)": 0,
+						"Ranger: Swarmkeeper": 0,
+						"Paladin: Conquest": 0,
+						"Sorcerer: Aberrant Mind": 0,
+						"Barbarian: Ancestral Guardian": 0,
+						"Cleric: Twilight": 0,
+						"Druid: Wildfire": 0,
+						"Warlock: Undying": 0,
+						"Artificer: Battle Smith": 0,
+						"Paladin: Crown": 0,
+						"Cleric: Ambition (PSA)": 0,
+						"Paladin: Vengeance": 0,
+						"Warlock: Hexblade": 0,
+						"Ranger: Horizon Walker": 0,
+						"Ranger: Monster Slayer": 0,
+						"Druid: Land, Forest": 0,
+						"Cleric: Life": 0,
+						"Paladin: Devotion": 0,
+						"Barbarian: Totem Warrior": 0,
+						"Warlock: Fathomless": 0,
+						"Artificer: Alchemist": 0,
+						"Druid: Land, Desert": 0,
+						"Warlock: Fiend": 0,
+						"Cleric: Trickery": 0,
+						"Warlock: Archfey": 0,
+						"Warlock: Genie, Marid": 0,
+						"Monk: Sun Soul": 0,
+						"Warlock: Genie, Efreeti": 0,
+						"Cleric: Light": 0,
+						"Cleric: Tempest": 0,
+						"Paladin: Redemption": 0,
+						"Ranger: Fey Wanderer": 0,
+						"Warlock: Great Old One": 0,
+						"Druid: Land, Underdark": 0,
+						"Bard: Glamour": 0,
+						"Cleric: Order": 0,
+						"Paladin: Glory": 0,
+						"Druid: Land, Arctic": 0,
+						"Paladin: Ancients": 0,
+						"Artificer: Artillerist": 0,
+						"Druid: Land, Coast": 0,
+						"Warlock: Genie": 0,
+						"Cleric: War": 0,
+						"Warlock: Celestial": 0,
+						"Druid: Land, Swamp": 0,
+						"Monk: Shadow": 0,
+						"Sorcerer: Shadow": 0,
+						"Druid: Land, Grassland": 0,
+						"Cleric: Strength (PSA)": 0,
+						"Cleric: Zeal (PSA)": 0,
+						"Ranger: Gloom Stalker": 0,
+						"Barbarian: Giant": 0,
+						"Druid: Land": 0,
+						"Fighter: Arcane Archer": 0,
+						"Bard: Moon": 0,
+						"Artificer: Armorer": 0,
+						"Warlock: Genie, Djinni": 0,
+						"Bard: Spirits": 0,
+						"Druid: Stars": 0,
+						"Druid: Land, Mountain": 0,
+						"Warlock: Genie, Dao": 0,
+						"Wizard: Illusion": 0,
+						"Monk: Open Hand": 0,
+						"Fighter: Psi Warrior": 0,
+						"Ranger: Drakewarden": 0,
+						"Druid: Land, Tropical Land": 0,
+						"Sorcerer: Clockwork": 0,
+						"Warlock: Vestige, Life Domain": 0,
+						"Ranger: Hollow Warden": 0,
+						"Sorcerer: Draconic": 0,
+						"Artificer: Reanimator": 0,
+						"Warlock: Vestige, Light Domain": 0,
+						"Sorcerer: Aberrant": 0,
+						"Sorcerer: Spellfire": 0,
+						"Paladin: Noble Genies": 0,
+						"Artificer: Cartographer": 0,
+						"Barbarian: Wild Heart": 0,
+						"Rogue: Scion of the Three": 0,
+						"Druid: Land, Arid Land": 0,
+						"Warlock: Vestige, Trickery Domain": 0,
+						"Fighter: Banneret": 0,
+						"Druid: Land, Polar Land": 0,
+						"Ranger: Winter Walker": 0,
+						"Druid: Sea": 0,
+						"Warlock: Vestige, War Domain": 0,
+						"Monk: Elements": 0,
+						"Druid: Land, Temperate Land": 0,
+						"Rogue: Phantom": 0,
+						"Mage: Evoker": 0,
+						"Priest: Life": 0,
+						"Evoker: Draconic": 0,
+						"Cleric: Discipline": 0,
+						"Priest: Discipline": 0,
+						"Barbarian: Spiritual Guardian": 0,
+						"Shaman: Spiritual Guardian": 0,
+						"Paladin: Holy": 0,
+						"Demon Hunter: Demon Hunter, Vengeance": 0,
+						"Death Knight: Ebon Blade, Unholy": 0,
+						"Demon Hunter: Demon Hunter, Havoc": 0,
+						"Death Knight: Ebon Blade": 0,
+						"Death Knight: Ebon Blade, Frost": 0,
+						"Demon Hunter: Demon Hunter": 0,
+						"Cleric: Shadow": 0,
+						"Priest: Shadow": 0,
+						"Priest: War": 0,
+						"Barbarian: Elements": 0,
+						"Shaman: Elements": 0,
+						"Death Knight: Ebon Blade, Blood": 0,
+						"Evoker: Draconic, Devastation": 0,
+						"Demon Hunter: Demon Hunter, Devourer": 0
+					},
+					"nestsHidden": {
+						"Artificer": true,
+						"Barbarian": true,
+						"Bard": true,
+						"Cleric": true,
+						"Druid": true,
+						"Fighter": true,
+						"Monk": true,
+						"Paladin": true,
+						"Ranger": true,
+						"Rogue": true,
+						"Sorcerer": true,
+						"Warlock": true,
+						"Wizard": true,
+						"Death Knight": true,
+						"Demon Hunter": true,
+						"Evoker": true,
+						"Mage": true,
+						"Priest": true,
+						"Shaman": true
+					}
+				},
+				"Optional/Variant Class": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Bard [BMT]": 0,
+						"Sorcerer [BMT]": 0,
+						"Warlock [BMT]": 0,
+						"Wizard [BMT]": 0,
+						"Artificer [FTD]": 0,
+						"Ranger [FTD]": 0,
+						"Sorcerer [FTD]": 0,
+						"Wizard [FTD]": 0,
+						"Druid [FTD]": 0,
+						"Bard [FTD]": 0,
+						"Warlock [FTD]": 0,
+						"Bard [TCE]": 0,
+						"Ranger [TCE]": 0,
+						"Druid [TCE]": 0,
+						"Wizard [TCE]": 0,
+						"Cleric [TCE]": 0,
+						"Sorcerer [TCE]": 0,
+						"Warlock [TCE]": 0,
+						"Paladin [TCE]": 0,
+						"Sorcerer [XGE]": 0,
+						"Wizard [XGE]": 0,
+						"Druid [XGE]": 0,
+						"Ranger [XGE]": 0,
+						"Artificer [XGE]": 0,
+						"Bard [XGE]": 0,
+						"Warlock [XGE]": 0,
+						"Cleric [XGE]": 0,
+						"Paladin [XGE]": 0
+					},
+					"nestsHidden": {
+						"Fizban’s Treasury of Dragons": true,
+						"Tasha’s Cauldron of Everything": true,
+						"The Book of Many Things": true,
+						"Xanathar’s Guide to Everything": true
+					}
+				},
+				"Species": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Elf": 0,
+						"Elf (High)": 0,
+						"Genasi (Water)": 0,
+						"Half-Elf (Variant; Moon Elf or Sun Elf Descent)": 0,
+						"Khoravar": 0,
+						"Kobold": 0,
+						"Merfolk (Ixalan; Blue) (PSX)": 0,
+						"Merfolk (Zendikar; Ula Creed) (PSZ)": 0,
+						"Halfling (Mark of Hospitality)": 0,
+						"Dwarf (Mark of Warding)": 0,
+						"Human (Mark of Handling)": 0,
+						"Yuan-Ti": 0,
+						"Yuan-ti Pureblood": 0,
+						"Gnome (Mark of Scribing)": 0,
+						"Half-Elf (Variant; Mark of Detection)": 0,
+						"Tiefling (Mammon)": 0,
+						"Tiefling (Levistus)": 0,
+						"Halfling (Mark of Healing)": 0,
+						"Human (Mark of Sentinel)": 0,
+						"Genasi (Earth)": 0,
+						"Merfolk (Zendikar; Cosi Creed) (PSZ)": 0,
+						"Gnome (Deep) (DMG'14)": 0,
+						"Human (Mark of Passage)": 0,
+						"Tiefling (Zariel)": 0,
+						"Genasi (Fire)": 0,
+						"Tiefling (Mephistopheles)": 0,
+						"Tiefling (Variant; Hellfire)": 0,
+						"Tiefling (Fierna)": 0,
+						"Tiefling (Variant; Devil's Tongue)": 0,
+						"Elf (Zendikar; Mul Daya Nation) (PSZ)": 0,
+						"Elf (Mark of Shadow)": 0,
+						"Half-Orc (Variant; Mark of Finding)": 0,
+						"Human (Variant; Mark of Finding)": 0,
+						"Human (Mark of Making)": 0,
+						"Half-Elf (Variant; Mark of Storm)": 0,
+						"Tiefling (Baalzebul)": 0,
+						"Astral Elf": 0,
+						"Elf (Drow)": 0,
+						"Half-Elf (Variant; Drow Descent)": 0,
+						"Tiefling": 0,
+						"Tiefling (Asmodeus)": 0,
+						"Tiefling (Variant; Infernal Legacy)": 0,
+						"Aasimar (DMG'14)": 0,
+						"Firbolg": 0,
+						"Gith (Githzerai)": 0,
+						"Githzerai": 0,
+						"Tiefling (Dispater)": 0,
+						"Deep Gnome": 0,
+						"Hexblood": 0,
+						"Tiefling (Glasya)": 0,
+						"Elf (Kaladesh; Vahadar) (PSK)": 0,
+						"Faerie": 0,
+						"Fairy": 0,
+						"Halfling (Lotusden)": 0,
+						"Merfolk (Ixalan; Green) (PSX)": 0,
+						"Merfolk (Zendikar; Emeria Creed) (PSZ)": 0,
+						"Duergar": 0,
+						"Dwarf (Duergar)": 0,
+						"Genasi (Air)": 0,
+						"Triton": 0,
+						"Siren (PSX)": 0,
+						"Aarakocra": 0,
+						"Elf (Pallid)": 0,
+						"Gith (Githyanki)": 0,
+						"Githyanki": 0,
+						"Aasimar": 0,
+						"Aasimar (Fallen)": 0,
+						"Aasimar (Protector)": 0,
+						"Aasimar (Scourge)": 0,
+						"Gnome (Forest)": 0,
+						"Elf (Eladrin) (DMG'14)": 0,
+						"Flamekin": 0,
+						"Rimekin": 0,
+						"Draenei": 0,
+						"Haranir": 0,
+						"Gnome": 0
+					},
+					"nestsHidden": {
+						"(No Subspecies)": true,
+						"Aasimar": true,
+						"Dwarf": true,
+						"Elf": true,
+						"Elf (Kaladesh)": true,
+						"Elf (Zendikar)": true,
+						"Genasi": true,
+						"Gith": true,
+						"Gnome": true,
+						"Half-Elf": true,
+						"Half-Orc": true,
+						"Halfling": true,
+						"Human": true,
+						"Merfolk": true,
+						"Tiefling": true
+					}
+				},
+				"Background": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Dimir Operative": 0,
+						"Simic Scientist": 0,
+						"Boros Legionnaire": 0,
+						"Selesnya Initiate": 0,
+						"Golgari Agent": 0,
+						"Izzet Engineer": 0,
+						"Witherbloom Student": 0,
+						"Lorehold Student": 0,
+						"Azorius Functionary": 0,
+						"Quandrix Student": 0,
+						"Silverquill Student": 0,
+						"Gruul Anarch": 0,
+						"Orzhov Representative": 0,
+						"Rakdos Cultist": 0,
+						"Prismari Student": 0
+					},
+					"nestsHidden": {}
+				},
+				"Feat": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Boon of Magic School Mastery": 0,
+						"Boon of Siberys": 0,
+						"Magic Connoisseur": 0,
+						"Aberrant Dragonmark": 0,
+						"Divinely Favored": 0,
+						"Magic Initiate": 0,
+						"Shadow Touched": 0,
+						"Shadow-Touched": 0,
+						"Strixhaven Initiate": 0,
+						"Vampire Touched": 0,
+						"Adept of the Black Robes": 0,
+						"Warlike Familiar": 0,
+						"Adept of the White Robes": 0,
+						"Adept of the Red Robes": 0,
+						"Fey Touched": 0,
+						"Fey-Touched": 0,
+						"Arcane Warrior": 0,
+						"Artificer Initiate": 0,
+						"Cold Caster": 0,
+						"Initiate of High Sorcery": 0,
+						"Quicksmithing": 0,
+						"Ritual Caster": 0,
+						"Rune Shaper": 0,
+						"Svirfneblin Magic": 0,
+						"Arcane Undertaker": 0,
+						"Scion of the Outer Planes": 0,
+						"Spell Sniper": 0,
+						"Gift of the Metallic Dragon": 0,
+						"Drow High Magic": 0,
+						"Telepathic": 0,
+						"Druidic Warrior": 0,
+						"Wood Elf Magic": 0,
+						"Servo Crafting": 0,
+						"Strixhaven Mascot": 0,
+						"Blessed Warrior": 0,
+						"Light Bringer": 0,
+						"Telekinetic": 0,
+						"Fey Teleportation": 0,
+						"Outlands Envoy": 0,
+						"Cartomancer": 0,
+						"Mark of Hospitality": 0,
+						"Mark of Warding": 0,
+						"Second Skin": 0,
+						"Mark of Handling": 0,
+						"Mark of Scribing": 0,
+						"Transmutation Adept": 0,
+						"Mark of Detection": 0,
+						"Mark of Healing": 0,
+						"Gathered Whispers": 0,
+						"Abjuration Adept": 0,
+						"Enclave Magic": 0,
+						"Watchers": 0,
+						"Mark of Sentinel": 0,
+						"Necromancy Adept": 0,
+						"Mark of Passage": 0,
+						"Treacherous Allure": 0,
+						"Touch of Death": 0,
+						"Evocation Adept": 0,
+						"Divination Adept": 0,
+						"Mark of Finding": 0,
+						"Mark of Shadow": 0,
+						"Conjuration Adept": 0,
+						"Mark of Making": 0,
+						"Mark of Storm": 0,
+						"Enchantment Adept": 0,
+						"Child of the Sun": 0,
+						"Familiar Friend": 0,
+						"Arcane Overload": 0,
+						"Cloying Mists": 0,
+						"Arcane Infiltrator": 0,
+						"Boon of Misty Escape": 0,
+						"Arcane Omens": 0,
+						"Illusion Adept": 0,
+						"Shadowmoor Hexer": 0,
+						"Living Shadow": 0,
+						"Arcane Artist": 0,
+						"Boon of Revelry": 0,
+						"Arcane Safeguard": 0,
+						"Spellfire Spark": 0,
+						"Emerald Enclave Fledgling": 0,
+						"Arcane Eloquence": 0,
+						"Void Warrior": 0,
+						"Inscription Adept": 0
+					},
+					"nestsHidden": {}
+				},
+				"Other Option/Feature": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Pact of the Tome": 0,
+						"Book of Ancient Secrets": 0,
+						"Master of Myriad Forms": 0,
+						"Undying Servitude": 0,
+						"Visions of Distant Realms": 0,
+						"Thief of Five Fates": 0,
+						"Sign of Ill Omen": 0,
+						"Sweeping Cinder Strike": 0,
+						"Bewitching Whispers": 0,
+						"Breath of Winter": 0,
+						"Dreadful Word": 0,
+						"Minions of Chaos": 0,
+						"Eldritch Sight": 0,
+						"Mask of Many Faces": 0,
+						"Druidic Warrior": 0,
+						"Fiendish Vigor": 0,
+						"Pact of the Chain": 0,
+						"Flames of the Phoenix": 0,
+						"Ride the Wind": 0,
+						"Trickster's Escape": 0,
+						"Mist Stance": 0,
+						"Blessed Warrior": 0,
+						"Rush of the Gale Spirits": 0,
+						"Chains of Carceri": 0,
+						"Clench of the North Wind": 0,
+						"Shroud of Shadow": 0,
+						"Otherworldly Leap": 0,
+						"Ascendant Step": 0,
+						"Armor of Shadows": 0,
+						"Sculptor of Flesh": 0,
+						"Far Scribe": 0,
+						"Gong of the Summit": 0,
+						"Misty Visions": 0,
+						"Mire the Mind": 0,
+						"Beast Speech": 0,
+						"Whispers of the Grave": 0,
+						"Eternal Mountain Defense": 0,
+						"Fist of Four Thunders": 0,
+						"River of Hungry Flame": 0,
+						"Wave of Rolling Earth": 0,
+						"Gift of the Depths": 0,
+						"One with Shadows": 0,
+						"Pact of the Legion": 0,
+						"Legion Summoning": 0
+					},
+					"nestsHidden": {}
+				},
+				"Components & Miscellaneous": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Concentration": 0,
+						"Verbal": 0,
+						"Somatic": 0,
+						"Material": 0,
+						"Royalty": 0,
+						"Material with Cost": 0,
+						"Material is Consumed": 0,
+						"Material is Optionally Consumed": 0,
+						"HL": 0,
+						"THP": 0,
+						"SGT": 0,
+						"PRM": 0,
+						"SCL": 0,
+						"SCT": 0,
+						"SMN": 0,
+						"MAC": 0,
+						"TP": 0,
+						"FMV": 0,
+						"RO": 0,
+						"LGTS": 0,
+						"LGT": 0,
+						"UA": 0,
+						"UBA": 0,
+						"PS": 0,
+						"OBS": 0,
+						"DFT": 0,
+						"AAD": 0,
+						"OBJ": 0,
+						"ADV": 0,
+						"PIR": 0,
+						"BO": 0,
+						"WLT": 0,
+						"ALT": 0,
+						"Ritual": 0,
+						"Legacy": 0,
+						"Reprinted": 0,
+						"Has Images": 0,
+						"Has Token": 0,
+						"SRD 5.1": 0,
+						"Basic Rules (5e/2014)": 0,
+						"Has Info": 0,
+						"SRD 5.2": 0,
+						"Basic Rules (5.5e/2024)": 0
+					},
+					"nestsHidden": {}
+				},
+				"Group": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {},
+					"nestsHidden": {}
+				},
+				"School": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"A": 0,
+						"C": 0,
+						"D": 0,
+						"E": 0,
+						"V": 0,
+						"I": 0,
+						"N": 0,
+						"P": 0,
+						"T": 0
+					},
+					"nestsHidden": {}
+				},
+				"Subschool": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {},
+					"nestsHidden": {}
+				},
+				"Damage Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0
+					},
+					"nestsHidden": {}
+				},
+				"Conditions Inflicted": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"blinded": 0,
+						"charmed": 0,
+						"deafened": 0,
+						"exhaustion": 0,
+						"frightened": 0,
+						"grappled": 0,
+						"incapacitated": 0,
+						"invisible": 0,
+						"paralyzed": 0,
+						"petrified": 0,
+						"poisoned": 0,
+						"prone": 0,
+						"restrained": 0,
+						"stunned": 0,
+						"unconscious": 0
+					},
+					"nestsHidden": {}
+				},
+				"Spell Attack": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"M": 0,
+						"R": 0,
+						"O": 0
+					},
+					"nestsHidden": {}
+				},
+				"Saving Throw": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"strength": 0,
+						"dexterity": 0,
+						"constitution": 0,
+						"intelligence": 0,
+						"wisdom": 0,
+						"charisma": 0
+					},
+					"nestsHidden": {}
+				},
+				"Ability Check": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"strength": 0,
+						"dexterity": 0,
+						"constitution": 0,
+						"intelligence": 0,
+						"wisdom": 0,
+						"charisma": 0
+					},
+					"nestsHidden": {}
+				},
+				"Cast Time": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"action": 0,
+						"bonus": 0,
+						"reaction": 0,
+						"round": 0,
+						"minute": 0,
+						"hour": 0,
+						"special": 0
+					},
+					"nestsHidden": {}
+				},
+				"Duration": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 8,
+						"curMin": 0,
+						"curMax": 8
+					}
+				},
+				"Range": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Self": 0,
+						"Touch": 0,
+						"Point": 0,
+						"Self (Area)": 0,
+						"Special": 0
+					},
+					"nestsHidden": {}
+				},
+				"Area Style": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"ST": 0,
+						"MT": 0,
+						"R": 0,
+						"N": 0,
+						"C": 0,
+						"Y": 0,
+						"H": 0,
+						"E": 0,
+						"L": 0,
+						"S": 0,
+						"Q": 0,
+						"W": 0
+					},
+					"nestsHidden": {}
+				},
+				"Affects Creature Types": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"aberration": 0,
+						"beast": 0,
+						"celestial": 0,
+						"construct": 0,
+						"dragon": 0,
+						"elemental": 0,
+						"fey": 0,
+						"fiend": 0,
+						"giant": 0,
+						"humanoid": 0,
+						"monstrosity": 0,
+						"ooze": 0,
+						"plant": 0,
+						"undead": 0
+					},
+					"nestsHidden": {}
+				}
+			}
+		},
+		"filterBoxState_items.html": {
+			"box": {
+				"meta": {
+					"modeCombineFilters": "and",
+					"isSummaryHidden": false,
+					"isPrereleaseDefaultHidden": false,
+					"isBrewDefaultHidden": false
+				},
+				"minisHidden": {},
+				"combineAs": {}
+			},
+			"filters": {
+				"Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"TCE": 1,
+						"FTD": 1,
+						"BMT": 1,
+						"DMG": 1,
+						"CoS": 1,
+						"SjA": 0,
+						"TftYP-THSoT": 1,
+						"XDMG": 1,
+						"BGDIA": 1,
+						"CM": 1,
+						"CoA": 0,
+						"DSotDQ": 1,
+						"GoS": 1,
+						"IDRotF": 1,
+						"PotA": 1,
+						"SKT": 1,
+						"ToFW": 1,
+						"WDMM": 1,
+						"KftGV": 1,
+						"OoW": 1,
+						"WBtW": 1,
+						"VEoR": 1,
+						"PHB": 1,
+						"XPHB": 1,
+						"HotB": 1,
+						"QftIS": 1,
+						"SCC-ARiR": 1,
+						"SLW": 1,
+						"WDH": 1,
+						"FRHoF": 1,
+						"BGG": 1,
+						"ERLW": 1,
+						"MOT": 1,
+						"SCC": 1,
+						"DrDe-DaS": 1,
+						"SDW": 1,
+						"TftYP-TFoF": 1,
+						"TftYP-TSC": 1,
+						"TTP": 0,
+						"PaBTSO": 1,
+						"ToA": 1,
+						"NRH-TLT": 0,
+						"PSX": 0,
+						"NRH-AT": 0,
+						"DrDe-TFV": 1,
+						"TftYP": 1,
+						"TftYP-AtG": 1,
+						"TftYP-DiT": 1,
+						"TftYP-ToH": 1,
+						"TftYP-WPM": 1,
+						"EGW": 1,
+						"DrDe-DotSC": 1,
+						"SCC-HfMT": 1,
+						"IMR": 0,
+						"LLK": 0,
+						"NF": 1,
+						"AU": 1,
+						"HotDQ": 1,
+						"HoL": 1,
+						"GGR": 1,
+						"DrDe-BD": 1,
+						"CRCotN": 1,
+						"BQGT": 0,
+						"FFotR": 1,
+						"JttRC": 1,
+						"DrDe-FWtVC": 1,
+						"HftT": 1,
+						"LRDT": 1,
+						"OotA": 1,
+						"RoT": 1,
+						"SCC-CK": 1,
+						"EFR": 1,
+						"AAG": 1,
+						"ScoEE": 0,
+						"DrDe-SD": 1,
+						"DrDe-TDoN": 1,
+						"XGE": 1,
+						"ToD": 1,
+						"DD": 1,
+						"DoSI": 1,
+						"RoTOS": 1,
+						"LoX": 1,
+						"DIP": 1,
+						"LMoP": 1,
+						"EFA": 1,
+						"LR": 0,
+						"DitLCoT": 1,
+						"ToR": 1,
+						"AitFR-DN": 0,
+						"US": 1,
+						"FRAiF": 1,
+						"WttHC": 1,
+						"AI": 1,
+						"AitFR-AVT": 0,
+						"AitFR-FCD": 0,
+						"DC": 1,
+						"UtHftLH": 0,
+						"HBTD": 0,
+						"XMM": 1,
+						"VNotEE": 1,
+						"RMBRE": 1,
+						"AUD": 1,
+						"XMtS": 0,
+						"SCC-TMM": 1,
+						"RHW": 1,
+						"DrDe-BtS": 1,
+						"LK": 0,
+						"MTF": 1,
+						"FS": 1,
+						"KKW": 1,
+						"DrDe-ACfaS": 1,
+						"VGM": 1,
+						"SatO": 1,
+						"NRH-TCMC": 0,
+						"MM": 1,
+						"VRGR": 1,
+						"HAT-LMI": 0,
+						"RtG": 0,
+						"MPMM": 1,
+						"NRH-CoI": 0,
+						"DrDe-TWoO": 1,
+						"NRH-AWoL": 0,
+						"NRH-AVitW": 0,
+						"NRH-ASS": 0,
+						"MCV2DC": 0,
+						"AitFR-THP": 0,
+						"GotSF": 0,
+						"LFL": 1,
+						"BAM": 1,
+						"AZfyT": 0,
+						"EET": 1,
+						"OGA": 0,
+						"SCAG": 1,
+						"AitFR-ISF": 0
+					},
+					"nestsHidden": {}
+				},
+				"Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"wondrous item": 0,
+						"spellcasting focus": 0,
+						"simple weapon": 0,
+						"melee weapon": 0,
+						"instrument": 0,
+						"rod": 0,
+						"wand": 0,
+						"adventuring gear": 0,
+						"trade good": 0,
+						"other": 0,
+						"ring": 0,
+						"martial weapon": 0,
+						"vehicle (air)": 0,
+						"food and drink": 0,
+						"treasure (gemstone)": 0,
+						"treasure (art object)": 0,
+						"shield": 0,
+						"futuristic": 0,
+						"heavy armor": 0,
+						"poison": 0,
+						"mount": 0,
+						"tattoo": 0,
+						"tack and harness": 0,
+						"medium armor": 0,
+						"staff": 0,
+						"potion": 0,
+						"renaissance": 0,
+						"explosive": 0,
+						"vehicle (space)": 0,
+						"vehicle (water)": 0,
+						"vehicle (land)": 0,
+						"treasure (coinage)": 0,
+						"gaming set": 0,
+						"tool": 0,
+						"modern": 0,
+						"ranged weapon": 0,
+						"light armor": 1,
+						"trade bar": 0,
+						"firearm": 0,
+						"scroll": 0,
+						"ammunition": 0,
+						"generic variant": 0,
+						"artisan's tools": 0
+					},
+					"nestsHidden": {}
+				},
+				"Tier": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"none": 0,
+						"minor": 0,
+						"major": 0
+					},
+					"nestsHidden": {}
+				},
+				"Rarity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"none": 0,
+						"common": 0,
+						"uncommon": 0,
+						"rare": 0,
+						"very rare": 0,
+						"legendary": 0,
+						"artifact": 0,
+						"varies": 0,
+						"unknown": 0,
+						"unknown (magic)": 0,
+						"other": 0
+					},
+					"nestsHidden": {}
+				},
+				"Property": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Light": 0,
+						"Heavy": 0,
+						"Two-Handed": 0,
+						"Versatile": 0,
+						"Thrown": 0,
+						"Finesse": 0,
+						"Vestige of Divergence": 0,
+						"Evolving Item": 0,
+						"Reach": 0,
+						"Ammunition": 0,
+						"Reload": 0,
+						"Burst Fire": 0,
+						"Loading": 0,
+						"special": 0
+					},
+					"nestsHidden": {}
+				},
+				"Attunement": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Requires Attunement": 0,
+						"Requires Attunement By...": 0,
+						"Attunement Optional": 0,
+						"No Attunement Required": 0,
+						"Class: Artificer": 0,
+						"Class: Cleric": 0,
+						"Class: Paladin": 0,
+						"Class: Wizard": 0,
+						"Class: Sorcerer": 0,
+						"Class: Monk": 0,
+						"Class: Druid": 0,
+						"Class: Ranger": 0,
+						"Class: Bard": 0,
+						"Class: Warlock": 0,
+						"Spellcaster": 0,
+						"Background: Azorius Functionary": 0,
+						"Skill Proficiency: Arcana": 0,
+						"Alignment: Any Non-Lawful Alignment": 0,
+						"Creature Type: Humanoid": 0,
+						"Alignment: Good": 0,
+						"Background: Boros Legionnaire": 0,
+						"Alignment: Any Non-Evil Alignment": 0,
+						"Background: Dimir Operative": 0,
+						"Species: Warforged": 0,
+						"Species: Dwarf": 0,
+						"Species: Elf": 0,
+						"Alignment: Evil": 0,
+						"Species: Half-Orc (Variant; Mark of Finding)": 0,
+						"Species: Human (Variant; Mark of Finding)": 0,
+						"Background: Golgari Agent": 0,
+						"Psionics": 0,
+						"Background: Gruul Anarch": 0,
+						"Language Proficiency: Infernal": 0,
+						"Background: Izzet Engineer": 0,
+						"Species: Dwarf (Mark of Warding)": 0,
+						"Alignment: Neutral Good": 0,
+						"Species: Half-Elf": 0,
+						"Background: Orzhov Representative": 0,
+						"Size: Small": 0,
+						"Intelligence: 3 or Higher": 0,
+						"Background: Rakdos Cultist": 0,
+						"Creature Type: Fey": 0,
+						"Species: Gnome (Mark of Scribing)": 0,
+						"Background: Selesnya Initiate": 0,
+						"Background: Simic Scientist": 0,
+						"Alignment: Chaotic Good": 0,
+						"Alignment: Chaotic Evil": 0,
+						"Alignment: Lawful Neutral": 0,
+						"Alignment: Chaotic Neutral": 0,
+						"Alignment: Neutral": 0,
+						"Alignment: Lawful Good": 0,
+						"Alignment: Lawful Evil": 0,
+						"Alignment: Neutral Evil": 0
+					},
+					"nestsHidden": {}
+				},
+				"Category": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Basic": 0,
+						"Generic Variant": 0,
+						"Specific Variant": 0,
+						"Other": 0
+					},
+					"nestsHidden": {}
+				},
+				"Cost": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 145,
+						"curMin": 0,
+						"curMax": 145
+					}
+				},
+				"Weight": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 100,
+						"curMin": 0,
+						"curMax": 100
+					}
+				},
+				"Spellcasting Focus": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Artificer": 0,
+						"Bard": 0,
+						"Cleric": 0,
+						"Druid": 0,
+						"Paladin": 0,
+						"Ranger": 0,
+						"Sorcerer": 0,
+						"Warlock": 0,
+						"Wizard": 0
+					},
+					"nestsHidden": {}
+				},
+				"Weapon Damage Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"S": 0,
+						"B": 0,
+						"O": 0,
+						"P": 0,
+						"R": 0,
+						"Y": 0,
+						"N": 0,
+						"C": 0
+					},
+					"nestsHidden": {}
+				},
+				"Weapon Damage Dice": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"1": 0,
+						"1d4": 0,
+						"1d6": 0,
+						"1d8": 0,
+						"1d10": 0,
+						"1d12": 0,
+						"2d6": 0,
+						"2d8": 0,
+						"3d12": 0,
+						"6d8": 0,
+						"2d4": 0,
+						"2d10": 0,
+						"3d6": 0,
+						"3d8": 0
+					},
+					"nestsHidden": {}
+				},
+				"Armor Class": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 21,
+						"curMin": 0,
+						"curMax": 21
+					}
+				},
+				"Range": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Normal": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 150,
+						"curMin": 0,
+						"curMax": 150
+					}
+				},
+				"Long": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"min": 0,
+						"max": 600,
+						"curMin": 0,
+						"curMax": 600
+					}
+				},
+				"Bonus": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Armor Class": 0,
+						"Proficiency Bonus": 0,
+						"Spell Attacks": 0,
+						"Spell Save DC": 0,
+						"Saving Throws": 0,
+						"Weapon Attack and Damage Rolls": 0,
+						"Weapon Attack and Damage Rolls (+1)": 0,
+						"Weapon Attack and Damage Rolls (+2)": 0,
+						"Weapon Attack and Damage Rolls (+3)": 0,
+						"Weapon Attack Rolls": 0,
+						"Weapon Attack Rolls (+1)": 0,
+						"Weapon Attack Rolls (+2)": 0,
+						"Weapon Attack Rolls (+3)": 0,
+						"Weapon Damage Rolls": 0,
+						"Weapon Damage Rolls (+1)": 0,
+						"Weapon Damage Rolls (+2)": 0,
+						"Weapon Damage Rolls (+3)": 0
+					},
+					"nestsHidden": {}
+				},
+				"Damage": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Vulnerability": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0
+					},
+					"nestsHidden": {}
+				},
+				"Resistance": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0
+					},
+					"nestsHidden": {}
+				},
+				"Immunity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0
+					},
+					"nestsHidden": {}
+				},
+				"Condition Immunity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"blinded": 0,
+						"charmed": 0,
+						"deafened": 0,
+						"exhaustion": 0,
+						"frightened": 0,
+						"grappled": 0,
+						"incapacitated": 0,
+						"invisible": 0,
+						"paralyzed": 0,
+						"petrified": 0,
+						"poisoned": 0,
+						"prone": 0,
+						"restrained": 0,
+						"stunned": 0,
+						"unconscious": 0,
+						"disease": 0
+					},
+					"nestsHidden": {}
+				},
+				"Miscellaneous": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Ability Score Adjustment": 0,
+						"Charges": 0,
+						"Cursed": 0,
+						"Grants Language": 0,
+						"Grants Proficiency": 0,
+						"Magic": 0,
+						"Mundane": 0,
+						"Sentient": 0,
+						"Speed Adjustment": 0,
+						"Item Group": 0,
+						"Bundle": 0,
+						"Legacy": 0,
+						"Has Images": 0,
+						"Has Info": 0,
+						"Reprinted": 2,
+						"Disadvantage on Stealth": 0,
+						"Strength Requirement": 0,
+						"Emits Light, Bright": 0,
+						"Emits Light, Dim": 0,
+						"SRD 5.1": 0,
+						"SRD 5.2": 0,
+						"Basic Rules (5.5e/2024)": 0,
+						"Basic Rules (5e/2014)": 0,
+						"Creates Food/Water": 0,
+						"Consumable": 0,
+						"Trinket Table": 0,
+						"Modified Copy": 0,
+						"Expanded Critical Range": 0,
+						"_isActive": true,
+						"_totals": {
+							"ignore": 27,
+							"yes": 0,
+							"no": 1
+						},
+						"_combineBlue": "or",
+						"_combineRed": "or"
+					},
+					"nestsHidden": {}
+				},
+				"Recharge Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"dawn": 0,
+						"dusk": 0,
+						"midnight": 0,
+						"special": 0,
+						"restLong": 0
+					},
+					"nestsHidden": {}
+				},
+				"Poison Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"ingested": 0,
+						"injury": 0,
+						"inhaled": 0,
+						"contact": 0
+					},
+					"nestsHidden": {}
+				},
+				"Mastery": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"topple|xphb": 0,
+						"graze|xphb": 0,
+						"nick|xphb": 0,
+						"push|xphb": 0,
+						"sap|xphb": 0,
+						"slow|xphb": 0,
+						"vex|xphb": 0,
+						"cleave|xphb": 0
+					},
+					"nestsHidden": {}
+				},
+				"Found On": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Magic Item Table A": 0,
+						"Magic Item Table B": 0,
+						"Magic Item Table C": 0,
+						"Magic Item Table D": 0,
+						"Magic Item Table E": 0,
+						"Magic Item Table F": 0,
+						"Magic Item Table G": 0,
+						"Magic Item Table H": 0,
+						"Magic Item Table I": 0,
+						"Arcana - Uncommon|XDMG": 0,
+						"Relics - Uncommon|XDMG": 0,
+						"Armaments - Uncommon|XDMG": 0,
+						"Arcana - Rare|XDMG": 0,
+						"Relics - Rare|XDMG": 0,
+						"Armaments - Rare|XDMG": 0,
+						"Arcana - Very Rare|XDMG": 0,
+						"Relics - Very Rare|XDMG": 0,
+						"Armaments - Very Rare|XDMG": 0,
+						"Implements - Uncommon|XDMG": 0,
+						"Arcana - Legendary|XDMG": 0,
+						"Armaments - Legendary|XDMG": 0,
+						"Relics - Legendary|XDMG": 0,
+						"Implements - Rare|XDMG": 0,
+						"Implements - Very Rare|XDMG": 0,
+						"Arcana - Common|XDMG": 0,
+						"Implements - Common|XDMG": 0,
+						"Armaments - Common|XDMG": 0,
+						"Relics - Common|XDMG": 0,
+						"Implements - Legendary|XDMG": 0
+					},
+					"nestsHidden": {}
+				},
+				"Base Item": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"sickle__phb": 0,
+						"drum__phb": 0,
+						"greataxe__phb": 0,
+						"warhammer__phb": 0,
+						"shield__xphb": 0,
+						"plate armor__phb": 0,
+						"plate armor__xphb": 0,
+						"battleaxe__phb": 0,
+						"battleaxe__xphb": 0,
+						"quarterstaff__phb": 0,
+						"dagger__phb": 0,
+						"shield__phb": 0,
+						"greatsword__phb": 0,
+						"greatsword__xphb": 0,
+						"longsword__phb": 0,
+						"spear__phb": 0,
+						"mace__phb": 0,
+						"breastplate__phb": 0,
+						"trident__phb": 0,
+						"quarterstaff__xphb": 0,
+						"shortsword__phb": 0,
+						"dagger__xphb": 0,
+						"flail__phb": 0,
+						"greatclub__phb": 0,
+						"warhammer__xphb": 0,
+						"whip__phb": 0,
+						"longsword__xphb": 0,
+						"chain mail__phb": 0,
+						"shortbow__phb": 0,
+						"studded leather armor__phb": 0,
+						"studded leather armor__xphb": 0,
+						"sickle__xphb": 0,
+						"maul__phb": 0,
+						"leather armor__phb": 0,
+						"horn__phb": 0,
+						"horn__xphb": 0,
+						"lyre__phb": 0,
+						"lyre__xphb": 0,
+						"lute__phb": 0,
+						"lute__xphb": 0,
+						"war pick__phb": 0,
+						"javelin__phb": 0,
+						"javelin__xphb": 0,
+						"club__phb": 0,
+						"longbow__phb": 0,
+						"musket__dmg": 0,
+						"club__xphb": 0,
+						"mace__xphb": 0,
+						"pike__phb": 0,
+						"morningstar__phb": 0,
+						"scimitar__phb": 0,
+						"scimitar__xphb": 0,
+						"dart__phb": 0,
+						"scale mail__phb": 0,
+						"rapier__phb": 0,
+						"sling__phb": 0,
+						"pistol__dmg": 0,
+						"greatclub__xphb": 0,
+						"trident__xphb": 0,
+						"chain shirt__phb": 0,
+						"breastplate__xphb": 0,
+						"scale mail__xphb": 0,
+						"spear__xphb": 0,
+						"antimatter rifle__dmg": 0,
+						"antimatter rifle__xdmg": 0,
+						"arrow__phb": 0,
+						"arrow__xphb": 0,
+						"automatic pistol__dmg": 0,
+						"automatic rifle__dmg": 0,
+						"automatic rifle__xdmg": 0,
+						"blowgun__phb": 0,
+						"blowgun__xphb": 0,
+						"blowgun needle__phb": 0,
+						"bolt__xphb": 0,
+						"chain mail__xphb": 0,
+						"chain shirt__xphb": 0,
+						"crossbow bolt__phb": 0,
+						"crystal__xphb": 0,
+						"dart__xphb": 0,
+						"double-bladed scimitar__erlw": 0,
+						"energy cell__dmg": 0,
+						"energy cell__xdmg": 0,
+						"firearm bullet__xphb": 0,
+						"flail__xphb": 0,
+						"glaive__phb": 0,
+						"glaive__xphb": 0,
+						"greataxe__xphb": 0,
+						"halberd__phb": 0,
+						"halberd__xphb": 0,
+						"half plate armor__phb": 0,
+						"half plate armor__xphb": 0,
+						"hand crossbow__phb": 0,
+						"hand crossbow__xphb": 0,
+						"handaxe__phb": 0,
+						"handaxe__xphb": 0,
+						"heavy crossbow__phb": 0,
+						"heavy crossbow__xphb": 0,
+						"hide armor__phb": 0,
+						"hide armor__xphb": 0,
+						"hooked shortspear__oota": 0,
+						"hoopak__dsotdq": 0,
+						"hunting rifle__dmg": 0,
+						"hunting rifle__xdmg": 0,
+						"lance__phb": 0,
+						"lance__xphb": 0,
+						"laser pistol__dmg": 0,
+						"laser pistol__xdmg": 0,
+						"laser rifle__dmg": 0,
+						"laser rifle__xdmg": 0,
+						"leather armor__xphb": 0,
+						"light crossbow__phb": 0,
+						"light crossbow__xphb": 0,
+						"light hammer__phb": 0,
+						"light hammer__xphb": 0,
+						"light repeating crossbow__oota": 0,
+						"longbow__xphb": 0,
+						"maul__xphb": 0,
+						"modern bullet__dmg": 0,
+						"morningstar__xphb": 0,
+						"musket__xphb": 0,
+						"needle__xphb": 0,
+						"net__phb": 0,
+						"orb__xphb": 0,
+						"padded armor__phb": 0,
+						"padded armor__xphb": 0,
+						"pike__xphb": 0,
+						"pistol__xphb": 0,
+						"rapier__xphb": 0,
+						"renaissance bullet__dmg": 0,
+						"revolver__dmg": 0,
+						"revolver__xdmg": 0,
+						"ring mail__phb": 0,
+						"ring mail__xphb": 0,
+						"rod__xphb": 0,
+						"semiautomatic pistol__xdmg": 0,
+						"shortbow__xphb": 0,
+						"shortsword__xphb": 0,
+						"shotgun__dmg": 0,
+						"shotgun__xdmg": 0,
+						"sling__xphb": 0,
+						"sling bullet__phb": 0,
+						"sling bullet__xphb": 0,
+						"spiked armor__scag": 0,
+						"splint armor__phb": 0,
+						"splint armor__xphb": 0,
+						"staff__xphb": 0,
+						"wand__xphb": 0,
+						"war pick__xphb": 0,
+						"whip__xphb": 0,
+						"wooden staff__xphb": 0,
+						"yklwa__toa": 0
+					},
+					"nestsHidden": {}
+				},
+				"Base Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"XPHB": 0,
+						"DMG": 0,
+						"XDMG": 0,
+						"PHB": 0,
+						"ERLW": 0,
+						"OotA": 0,
+						"DSotDQ": 0,
+						"SCAG": 0,
+						"ToA": 0
+					},
+					"nestsHidden": {}
+				},
+				"Class Features": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"replicate magic item|artificer|efa|2|efa": 0
+					},
+					"nestsHidden": {}
+				},
+				"Other Options and Features": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"replicate magic item|tce": 0
+					},
+					"nestsHidden": {}
+				},
+				"Attached Spells": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"fabricate": 0,
+						"move earth": 0,
+						"animate objects": 0,
+						"heat metal": 0,
+						"magic weapon": 0,
+						"mending": 0,
+						"shatter": 0,
+						"enlarge/reduce": 0,
+						"feather fall": 0,
+						"flesh to stone": 0,
+						"gaseous form": 0,
+						"polymorph": 0,
+						"reverse gravity": 0,
+						"fire bolt": 0,
+						"produce flame": 0,
+						"plane shift": 0,
+						"arcane lock": 0,
+						"charm monster": 0,
+						"fizban's platinum shield": 0,
+						"hold monster": 0,
+						"legend lore": 0,
+						"rary's telepathic bond": 0,
+						"raulothim's psychic lance": 0,
+						"rime's binding ice": 0,
+						"augury": 0,
+						"divination": 0,
+						"find the path": 0,
+						"foresight": 0,
+						"locate creature": 0,
+						"locate object": 0,
+						"arcane gate": 0,
+						"dimension door": 0,
+						"gate": 0,
+						"misty step": 0,
+						"teleportation circle": 0,
+						"word of recall": 0,
+						"conjure elemental": 0,
+						"teleport": 0,
+						"ensnaring strike": 0,
+						"detect evil and good": 0,
+						"levitate": 0,
+						"charm person": 0,
+						"sleep": 0,
+						"hold person": 0,
+						"ray of enfeeblement": 0,
+						"fear": 0,
+						"slow": 0,
+						"telekinesis": 0,
+						"disintegrate": 0,
+						"finger of death": 0,
+						"protection from evil and good": 0,
+						"cloudkill": 0,
+						"mage hand": 0,
+						"bigby's hand": 0,
+						"eyebite": 0,
+						"haste": 0,
+						"dispel magic": 0,
+						"magic missile": 0,
+						"cone of cold": 0,
+						"fireball": 0,
+						"lightning bolt": 0,
+						"wall of force": 0,
+						"globe of invulnerability": 0,
+						"hallucinatory terrain": 0,
+						"major image": 0,
+						"phantasmal killer": 0,
+						"thunderwave": 0,
+						"dominate monster": 0,
+						"animate dead": 0,
+						"circle of death": 0,
+						"compulsion": 0,
+						"heroism": 0,
+						"gust of wind": 0,
+						"stone shape": 0,
+						"lesser restoration": 0,
+						"dominate beast": 0,
+						"druidcraft": 0,
+						"plant growth": 0,
+						"create or destroy water": 0,
+						"invisibility": 0,
+						"spray of cards": 0,
+						"raise dead": 0,
+						"speak with plants": 0,
+						"chill touch": 0,
+						"banishment": 0,
+						"knock": 0,
+						"demiplane": 0,
+						"scorching ray": 0,
+						"web": 0,
+						"light": 0,
+						"beacon of hope": 0,
+						"aura of life": 0,
+						"aura of purity": 0,
+						"mass cure wounds": 0,
+						"power word kill": 0,
+						"ice storm": 0,
+						"crusader's mantle": 0,
+						"scrying": 0,
+						"detect thoughts": 0,
+						"hex": 0,
+						"suggestion": 0,
+						"intellect fortress": 0,
+						"message": 0,
+						"mind sliver": 0,
+						"sending": 0,
+						"tasha's mind whip": 0,
+						"tenser's floating disk": 0,
+						"mage armor": 0,
+						"shield": 0,
+						"leomund's tiny hut": 0,
+						"mordenkainen's private sanctum": 0,
+						"otiluke's resilient sphere": 0,
+						"summon aberration": 0,
+						"summon beast": 0,
+						"summon construct": 0,
+						"summon dragon": 0,
+						"summon elemental": 0,
+						"summon fey": 0,
+						"antimagic field": 0,
+						"flame strike": 0,
+						"prismatic wall": 0,
+						"time stop": 0,
+						"true resurrection": 0,
+						"wish": 0,
+						"true polymorph": 0,
+						"tasha's hideous laughter": 0,
+						"magic circle": 0,
+						"planar binding": 0,
+						"magic jar": 0,
+						"planar ally": 0,
+						"summon fiend": 0,
+						"detect magic": 0,
+						"tongues": 0,
+						"identify": 0,
+						"true seeing": 0,
+						"maze": 0,
+						"disguise self": 0,
+						"calm emotions": 0,
+						"comprehend languages": 0,
+						"darkness": 0,
+						"ray of frost": 0,
+						"shocking grasp": 0,
+						"daylight": 0,
+						"command": 0,
+						"mirror image": 0,
+						"mislead": 0,
+						"nystul's magic aura": 0,
+						"phantasmal force": 0,
+						"silent image": 0,
+						"sunbeam": 0,
+						"dissonant whispers": 0,
+						"illusory script": 0,
+						"awaken": 0,
+						"wall of thorns": 0,
+						"transport via plants": 0,
+						"crown of madness": 0,
+						"clairvoyance": 0,
+						"bane": 0,
+						"conjure celestial": 0,
+						"animal messenger": 0,
+						"insect plague": 0,
+						"contingency": 0,
+						"fog cloud": 0,
+						"entangle": 0,
+						"spirit lantern": 0,
+						"earthquake": 0,
+						"meld into stone": 0,
+						"compelled duel": 0,
+						"darkvision": 0,
+						"see invisibility": 0,
+						"heroes' feast": 0,
+						"nondetection": 0,
+						"faerie fire": 0,
+						"stinking cloud": 0,
+						"antipathy/sympathy": 0,
+						"dominate person": 0,
+						"enthrall": 0,
+						"hypnotic pattern": 0,
+						"modify memory": 0,
+						"prismatic spray": 0,
+						"wall of fire": 0,
+						"elemental weapon": 0,
+						"call lightning": 0,
+						"tsunami": 0,
+						"fly": 0,
+						"arms of hadar": 0,
+						"alter self": 0,
+						"pass without trace": 0,
+						"control weather": 0,
+						"cure wounds": 0,
+						"protection from energy": 0,
+						"wind wall": 0,
+						"animal friendship": 0,
+						"protection from poison": 0,
+						"shillelagh": 0,
+						"speak with animals": 0,
+						"barkskin": 0,
+						"confusion": 0,
+						"fire storm": 0,
+						"dream": 0,
+						"chaos bolt": 0,
+						"wall of ice": 0,
+						"otto's irresistible dance": 0,
+						"guiding bolt": 0,
+						"false life": 0,
+						"speak with dead": 0,
+						"summon undead": 0,
+						"vampiric touch": 0,
+						"leomund's secret chest": 0,
+						"create food and water": 0,
+						"warding bond": 0,
+						"guardian of faith": 0,
+						"detect poison and disease": 0,
+						"dancing lights": 0,
+						"passwall": 0,
+						"searing smite": 0,
+						"sleet storm": 0,
+						"bless": 0,
+						"branding smite": 0,
+						"greater restoration": 0,
+						"wind walk": 0,
+						"shining smite": 0,
+						"find familiar": 0,
+						"summon celestial": 0,
+						"etherealness": 0,
+						"freedom of movement": 0,
+						"fire shield": 0,
+						"death ward": 0,
+						"contact other plane": 0,
+						"dragon's breath": 0,
+						"water breathing": 0,
+						"glyph of warding": 0,
+						"symbol": 0,
+						"delayed blast fireball": 0,
+						"counterspell": 0,
+						"zone of truth": 0,
+						"enhance ability": 0,
+						"hellish rebuke": 0,
+						"reincarnate": 0,
+						"chain lightning": 0,
+						"stoneskin": 0,
+						"wall of stone": 0,
+						"burning hands": 0,
+						"water walk": 0,
+						"jump": 0,
+						"control water": 0,
+						"spike growth": 0,
+						"otiluke's freezing sphere": 0,
+						"heal": 0,
+						"resurrection": 0,
+						"commune": 0,
+						"mirage arcane": 0,
+						"regenerate": 0,
+						"simulacrum": 0,
+						"antagonize": 0,
+						"blight": 0,
+						"aura of vitality": 0,
+						"destructive wave": 0,
+						"spare the dying": 0,
+						"expeditious retreat": 0,
+						"spirit of death": 0,
+						"spider climb": 0,
+						"remove curse": 0,
+						"circle of power": 0,
+						"fortune's favor": 0,
+						"pulse wave": 0,
+						"gravity sinkhole": 0,
+						"giant insect": 0,
+						"flaming sphere": 0,
+						"locate animals or plants": 0,
+						"revivify": 0,
+						"divine word": 0,
+						"create undead": 0,
+						"evard's black tentacles": 0,
+						"sanctuary": 0,
+						"conjure animals": 0,
+						"summon lesser demons": 0,
+						"conjure fey": 0,
+						"conjure minor elementals": 0,
+						"conjure woodland beings": 0,
+						"goodberry": 0,
+						"healing word": 0,
+						"mordenkainen's faithful hound": 0,
+						"prestidigitation": 0,
+						"summon greater demon": 0,
+						"unseen servant": 0,
+						"longstrider": 0,
+						"clone": 0,
+						"blink": 0,
+						"purify food and drink": 0,
+						"catnap": 0,
+						"guidance": 0,
+						"find traps": 0,
+						"thunderous smite": 0,
+						"wrathful smite": 0
+					},
+					"nestsHidden": {}
+				}
+			}
+		},
+		"filterBoxState_optionalfeatures.html": {
+			"box": {
+				"meta": {
+					"modeCombineFilters": "and",
+					"isSummaryHidden": false,
+					"isPrereleaseDefaultHidden": false,
+					"isBrewDefaultHidden": false
+				},
+				"minisHidden": {},
+				"combineAs": {}
+			},
+			"filters": {
+				"Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"PHB": 1,
+						"XPHB": 1,
+						"TCE": 1,
+						"XGE": 1,
+						"AU": 1,
+						"ERLW": 1,
+						"EFA": 1
+					},
+					"nestsHidden": {}
+				},
+				"Feature Type": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"EI": 1,
+						"MV:B": 0,
+						"AI": 0,
+						"FS:F": 0,
+						"FS:R": 0,
+						"AS": 0,
+						"FS:P": 0,
+						"ED": 0,
+						"MM": 0,
+						"RP": 0,
+						"RN": 0,
+						"FS:B": 0,
+						"PB": 0
+					},
+					"nestsHidden": {}
+				},
+				"Prerequisite": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Pact Boon": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Tome": 0,
+						"Talisman": 0,
+						"Chain": 0,
+						"Blade": 0
+					},
+					"nestsHidden": {}
+				},
+				"Otherworldly Patron": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {},
+					"nestsHidden": {}
+				},
+				"Spell": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"eldritch blast": 0,
+						"Any Warlock Cantrip": 0,
+						"hex/curse": 0,
+						"Any Spell Attack Warlock Cantrip": 0
+					},
+					"nestsHidden": {}
+				},
+				"Level": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Warlock Level 2": 0,
+						"Artificer Level 14": 0,
+						"Warlock Level 9": 0,
+						"Warlock Level 5": 0,
+						"Warlock Level 7": 0,
+						"Warlock Level 12": 0,
+						"Artificer Level 6": 0,
+						"Monk (Four Elements) Level 17": 0,
+						"Warlock Level 15": 0,
+						"Monk (Four Elements) Level 6": 0,
+						"Monk (Four Elements) Level 11": 0,
+						"Artificer Level 10": 0,
+						"Fighter (Rune Knight) Level 7": 0
+					},
+					"nestsHidden": {}
+				},
+				"Feature": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Thirsting Blade": 0
+					},
+					"nestsHidden": {}
+				},
+				"Miscellaneous": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Has Info": 0,
+						"Has Images": 0,
+						"Legacy": 0,
+						"Grants Additional Spells": 0,
+						"SRD 5.1": 0,
+						"Reprinted": 2,
+						"SRD 5.2": 0
+					},
+					"nestsHidden": {}
+				}
+			}
+		},
+		"sublist_bestiary.html": {
+			"items": [
+				{
+					"h": "death%20tyrant_xmm",
+					"c": 1,
+					"cId": "27fe8a6e-f63f-4512-8c82-dfa89105766e"
+				},
+				{
+					"h": "bore%20worm_wdmm",
+					"c": 1,
+					"cId": "1ee58793-cd1c-441e-9f18-e5b85242ee73"
+				},
+				{
+					"h": "death%20knight_xmm",
+					"c": 3,
+					"cId": "5dc0575c-5929-4726-b0e0-437f37f00105"
+				},
+				{
+					"h": "greater%20death%20dragon_dsotdq",
+					"c": 1,
+					"cId": "3bdea500-0b6e-4b78-8c12-955262b4720b"
+				}
+			],
+			"sources": [
+				"XMM",
+				"WDMM",
+				"DSotDQ"
+			],
+			"saveId": "3aecf978-f57d-46e0-8b3f-9646cdc29b9c",
+			"activePartyId": "custom",
+			"statePartyComps": {
+				"custom": {
+					"state": {
+						"playersSimple": [
+							{
+								"count": 4,
+								"level": 1
+							}
+						]
+					}
+				},
+				"customAdvanced": {
+					"state": {
+						"colsExtraAdvanced": [],
+						"playersAdvanced": [
+							{
+								"name": "",
+								"level": 1,
+								"extras": []
+							}
+						]
+					}
+				}
+			},
+			"customShapeGroups": []
+		},
+		"filterBoxState_feats.html": {
+			"box": {
+				"meta": {
+					"modeCombineFilters": "and",
+					"isSummaryHidden": false,
+					"isPrereleaseDefaultHidden": false,
+					"isBrewDefaultHidden": false
+				},
+				"minisHidden": {},
+				"combineAs": {}
+			},
+			"filters": {
+				"Source": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or",
+						"isIncludeReferenceSources": false
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"pillDisplayMode": 0
+					},
+					"state": {
+						"RHW": 1,
+						"PL": 0,
+						"EFA": 1,
+						"ERLW": 1,
+						"XPHB": 1,
+						"AU": 1,
+						"PHB": 1,
+						"DSotDQ": 1,
+						"SatO": 1,
+						"WoW": 1,
+						"TCE": 1,
+						"ABH": 1,
+						"FRHoF": 1,
+						"XGE": 1,
+						"BMT": 1,
+						"LFL": 1,
+						"BGG": 1,
+						"FTD": 1,
+						"PSK": 0,
+						"SCC": 1,
+						"MTF": 1,
+						"PSX": 0
+					},
+					"nestsHidden": {}
+				},
+				"Category": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"D": 0,
+						"DG": 0,
+						"G": 0,
+						"O": 0,
+						"FS": 0,
+						"FS:P": 0,
+						"FS:R": 0,
+						"EB": 1,
+						"Other": 0
+					},
+					"nestsHidden": {}
+				},
+				"Ability Bonus": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"str": 0,
+						"dex": 0,
+						"con": 0,
+						"int": 0,
+						"wis": 0,
+						"cha": 0
+					},
+					"nestsHidden": {}
+				},
+				"Prerequisite": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Other": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Ability": 0,
+						"Species": 0,
+						"Psionics": 0,
+						"Proficiency": 0,
+						"Special": 0,
+						"Spellcasting": 0,
+						"Campaign": 0,
+						"ExclusiveFeatCategory": 0,
+						"Feat": 0,
+						"Race": 0,
+						"Feature": 0,
+						"Background": 0,
+						"FeatCategory": 0
+					},
+					"nestsHidden": {}
+				},
+				"Level": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Level 4": 0,
+						"Level 19": 0,
+						"Level 1": 0
+					},
+					"nestsHidden": {}
+				},
+				"Benefits": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Armor Proficiency": 0,
+						"Language Proficiency": 0,
+						"Skill Proficiency": 0,
+						"Spellcasting": 0,
+						"Tool Proficiency": 0,
+						"Weapon Proficiency": 0,
+						"Speed": 0,
+						"Damage Immunity": 0,
+						"Damage Resistance": 0,
+						"Condition Immunity": 0
+					},
+					"nestsHidden": {}
+				},
+				"Damage": {
+					"meta": {},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true,
+						"isUseDropdowns": false
+					},
+					"state": {
+						"mode": "and"
+					}
+				},
+				"Vulnerability": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0
+					},
+					"nestsHidden": {}
+				},
+				"Resistance": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0
+					},
+					"nestsHidden": {}
+				},
+				"Immunity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"acid": 0,
+						"bludgeoning": 0,
+						"cold": 0,
+						"fire": 0,
+						"force": 0,
+						"lightning": 0,
+						"necrotic": 0,
+						"piercing": 0,
+						"poison": 0,
+						"psychic": 0,
+						"radiant": 0,
+						"slashing": 0,
+						"thunder": 0
+					},
+					"nestsHidden": {}
+				},
+				"Condition Immunity": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"blinded": 0,
+						"charmed": 0,
+						"deafened": 0,
+						"exhaustion": 0,
+						"frightened": 0,
+						"grappled": 0,
+						"incapacitated": 0,
+						"invisible": 0,
+						"paralyzed": 0,
+						"petrified": 0,
+						"poisoned": 0,
+						"prone": 0,
+						"restrained": 0,
+						"stunned": 0,
+						"unconscious": 0,
+						"disease": 0
+					},
+					"nestsHidden": {}
+				},
+				"Miscellaneous": {
+					"meta": {
+						"combineBlue": "or",
+						"combineRed": "or"
+					},
+					"uiMeta": {
+						"isHidden": false,
+						"isMobileHeaderHidden": true
+					},
+					"state": {
+						"Has Info": 0,
+						"Has Images": 0,
+						"Legacy": 0,
+						"Reprinted": 2,
+						"SRD 5.2": 0,
+						"Basic Rules (5.5e/2024)": 0,
+						"Repeatable": 0,
+						"SRD 5.1": 0,
+						"Has Flavours": 0
+					},
+					"nestsHidden": {}
+				}
+			}
+		}
+	},
+	"syncStyle": {
+		"StyleSwitcher_style": "auto",
+		"StyleSwitcher_style-rollbox": "default",
+		"StyleSwitcher_style-wide": "false"
+	}
+}

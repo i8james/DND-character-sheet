@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#213b32">
+  <title>5e Character Sheet | Fieldnotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail" aria-label="Main navigation">
+      <a class="brand-mark" href="#top" aria-label="Fieldnotes home">F<span>.</span></a>
+      <nav class="rail-nav">
+        <a class="rail-link active" href="#home-view" data-view="home" aria-label="Home" title="Home"><span class="nav-glyph">&#8962;</span><span class="rail-label">Home</span></a>
+        <a class="rail-link" href="#sheet" data-view="sheet" aria-label="Character sheet" title="Character sheet"><span class="nav-glyph">&#9638;</span><span class="rail-label">Sheet</span></a>
+        <a class="rail-link" href="#library-view" data-view="library" aria-label="Library" title="Library"><span class="nav-glyph">&#9783;</span><span class="rail-label">Library</span></a>
+        <a class="rail-link" href="#spellbook" aria-label="Spellbook" title="Spellbook"><span class="nav-glyph">&#10033;</span><span class="rail-label">Spells</span></a>
+        <a class="rail-link" href="#references" aria-label="References" title="References"><span class="nav-glyph">&#8599;</span><span class="rail-label">Sources</span></a>
+      </nav>
+      <div class="rail-bottom"><span class="saved-dot" aria-hidden="true"></span><span id="save-status">Saved locally</span></div>
+    </aside>
+
+    <main id="top" class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><span>CAMPAIGN TOOLS</span><span class="crumb-separator">/</span><strong>5E CHARACTER SHEET</strong></div>
+        <div class="top-actions">
+          <button class="button button-quiet" id="save-button" type="button"><span aria-hidden="true">&#10003;</span> Save now</button>
+          <button class="button button-quiet" id="import-button" type="button"><span aria-hidden="true">&#8593;</span> Import</button>
+          <input id="import-file" type="file" accept="application/json,.json" hidden>
+          <button class="button button-quiet" id="export-button" type="button"><span aria-hidden="true">&#8595;</span> Export</button>
+          <button class="button button-ink" id="print-button" type="button"><span aria-hidden="true">&#9635;</span> Print sheet</button>
+        </div>
+      </header>
+
+      <section id="home-view" class="page-content home-view">
+        <div class="home-heading">
+          <div><p class="eyebrow">YOUR CAMPAIGN DESK</p><h1>Character archive</h1><p class="home-subtitle">Adventurers, sourcebooks, and your own creations.</p></div>
+          <div class="home-actions"><button id="create-character-button" class="button button-ink" type="button"><span aria-hidden="true">+</span> Create character</button><button id="open-library-button" class="button button-quiet" type="button">Browse books</button><button id="open-settings-button" class="button button-quiet" type="button"><span aria-hidden="true">&#9881;</span> Settings</button></div>
+        </div>
+        <section class="home-section" aria-labelledby="characters-heading">
+          <div class="home-section-heading"><div><p class="eyebrow">YOUR TABLE</p><h2 id="characters-heading">Characters <span id="character-count">0</span></h2></div><button id="new-character-small" class="text-button" type="button">+ New character</button></div>
+          <div id="character-list" class="character-grid"><p class="empty-state">Your character archive is empty. Create an adventurer to get started.</p></div>
+        </section>
+        <div class="home-columns">
+          <section class="home-section library-preview" aria-labelledby="books-heading">
+            <div class="home-section-heading"><div><p class="eyebrow">SOURCEBOOKS</p><h2 id="books-heading">Books & adventures</h2></div><button class="text-button" data-open-library type="button">View all ↗</button></div>
+            <div id="home-books" class="home-book-list"><p class="empty-state">Loading the 5e.tools library...</p></div>
+          </section>
+          <section class="home-section file-index" aria-labelledby="files-heading">
+            <div class="home-section-heading"><div><p class="eyebrow">LOCAL FILES</p><h2 id="files-heading">Your library files</h2></div><span class="heading-mark">JSON</span></div>
+            <p class="file-index-copy">Characters and homebrew entries are stored as separate, readable JSON files in this workspace.</p>
+            <div class="file-tree"><span>data/</span><span class="file-indent">characters/ <b id="character-file-count">0 files</b></span><span class="file-indent">homebrew/</span><span class="file-indent file-deeper">spells/ items/ monsters/ classes/ races/</span></div>
+            <button id="new-homebrew-button" class="button button-olive" type="button">Create homebrew option</button>
+            <label class="button button-quiet source-import-button" for="source-import-file">Import source JSON</label><input id="source-import-file" type="file" accept="application/json,.json" hidden>
+          </section>
+        </div>
+      </section>
+
+      <section id="library-view" class="page-content library-view" hidden>
+        <div class="library-heading"><div><p class="eyebrow">THE REFERENCE SHELF</p><h1>Books & catalogs</h1><p class="home-subtitle">Browse sourcebooks and jump to their entries on 5e.tools.</p></div><button class="button button-quiet" data-view="home" type="button">Back to home</button></div>
+        <div class="library-toolbar"><div class="catalog-tabs" role="group" aria-label="Library shelf"><button class="catalog-tab active" type="button" data-library-kind="books">Books</button><button class="catalog-tab" type="button" data-library-kind="adventures">Adventures</button></div><label class="library-search"><span>SEARCH THE SHELF</span><input id="library-search" type="search" placeholder="Title or source code" autocomplete="off"></label></div>
+        <p id="library-status" class="catalog-status" role="status" aria-live="polite">Loading 5e.tools books...</p>
+        <div id="book-list" class="book-grid"></div>
+        <section class="library-options" aria-labelledby="library-options-heading"><div class="home-section-heading"><div><p class="eyebrow">REFERENCE CATALOGS</p><h2 id="library-options-heading">Find an option</h2></div><button id="library-homebrew-button" class="text-button" type="button">Add homebrew +</button></div><div class="library-catalog-grid"><button type="button" data-open-catalog="spells"><span>01</span><strong>Spells</strong><small>5e.tools spell sources</small></button><button type="button" data-open-catalog="items"><span>02</span><strong>Items</strong><small>Equipment and magic items</small></button><a href="https://5e.tools/bestiary.html" target="_blank" rel="noopener noreferrer"><span>03</span><strong>Monsters</strong><small>Browse the 5e.tools bestiary ↗</small></a><a href="https://5e.tools/classes.html" target="_blank" rel="noopener noreferrer"><span>04</span><strong>Classes</strong><small>Class features and paths ↗</small></a><a href="https://5e.tools/races.html" target="_blank" rel="noopener noreferrer"><span>05</span><strong>Races</strong><small>Ancestries and traits ↗</small></a><a href="https://hitpointpress.com/humblewood/" target="_blank" rel="noopener noreferrer"><span>HW</span><strong>Humblewood</strong><small>Official source and purchases ↗</small></a></div><p class="file-index-copy">Have licensed Humblewood data in 5e.tools JSON format? Use Import source JSON on Home to split its options into individual local files.</p></section>
+        <section class="homebrew-section" aria-labelledby="homebrew-heading"><div class="home-section-heading"><div><p class="eyebrow">YOUR ORIGINAL OPTIONS</p><h2 id="homebrew-heading">Homebrew files</h2></div><button class="button button-olive" id="library-new-homebrew" type="button">Create option</button></div><div id="homebrew-list" class="homebrew-list"><p class="empty-state">No homebrew options yet.</p></div></section>
+      </section>
+
+      <div id="editor-view" hidden>
+      <div class="page-content">
+        <section class="character-banner" aria-label="Character identity">
+          <div class="banner-copy">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> ADVENTURER RECORD <span id="record-id">NO. 001</span></p>
+            <div class="name-line">
+              <input id="character-name" class="character-name" type="text" placeholder="Name your adventurer" aria-label="Character name" maxlength="60">
+              <span class="level-stamp">LEVEL <b id="level-display">1</b></span>
+            </div>
+            <div class="identity-line">
+              <label><span>CLASS</span><select id="class-select" aria-label="Class"></select></label>
+              <label><span>ANCESTRY</span><input id="race-input" type="text" list="race-options" placeholder="Choose a race or monster" maxlength="80"><datalist id="race-options"><option value="Dragonborn"><option value="Dwarf"><option value="Elf"><option value="Gnome"><option value="Half-Elf"><option value="Halfling"><option value="Half-Orc"><option value="Human"><option value="Tiefling"></datalist></label>
+              <label><span>SUBCLASS / PATH</span><select id="subclass-input" aria-label="Subclass or path"><option value="">Choose after selecting a class</option></select><input id="custom-subclass-input" type="text" placeholder="Enter custom path" maxlength="60" hidden></label>
+              <label><span>BACKGROUND</span><input id="background-input" type="text" placeholder="Add background" maxlength="60"></label>
+            </div>
+          </div>
+          <div class="banner-side">
+            <div class="level-control"><span>CHARACTER LEVEL</span><div class="stepper"><button type="button" data-step="-1" aria-label="Decrease level">&minus;</button><select id="level-input" aria-label="Character level"></select><button type="button" data-step="1" aria-label="Increase level">+</button></div><button id="level-up-button" class="button button-olive level-up-action" type="button">Level up <span aria-hidden="true">&#8593;</span></button></div>
+            <p class="class-summary" id="class-summary">d12 hit die <span>&middot;</span> Strength & Constitution saves</p>
+          </div>
+        </section>
+
+        <div class="sheet-utility-bar">
+          <div class="rules-source"><span class="source-pulse" aria-hidden="true"></span><span><strong>5e.tools data</strong> · Live catalog</span></div>
+          <label class="roll-mode-field"><span>ROLL MODE</span><select id="roll-mode" aria-label="Roll mode"><option value="normal">Normal</option><option value="advantage">Advantage</option><option value="disadvantage">Disadvantage</option></select></label>
+        </div>
+
+        <div class="content-grid" id="sheet">
+          <aside class="left-column">
+            <section class="panel ability-panel" aria-labelledby="ability-heading">
+              <div class="section-heading"><div><p class="eyebrow">THE SIX ABILITIES</p><h2 id="ability-heading">Ability scores</h2></div><span class="heading-mark">01</span></div>
+              <div id="ability-list" class="ability-list"></div>
+              <div class="derived-grid">
+                <div><span>PROFICIENCY</span><strong id="proficiency-bonus">+2</strong></div>
+                <div><span>PASSIVE PERCEPTION</span><strong id="passive-perception">10</strong></div>
+              </div>
+            </section>
+
+            <section class="panel saves-panel" aria-labelledby="saves-heading">
+              <div class="section-heading compact-heading"><div><p class="eyebrow">TRAINING</p><h2 id="saves-heading">Saving throws</h2></div><span class="heading-mark">02</span></div>
+              <div id="saving-throws" class="proficiency-list"></div>
+              <div class="field-divider"></div>
+              <div class="section-heading compact-heading skills-title"><div><p class="eyebrow">PRACTICE & INSTINCT</p><h2>Skills</h2></div></div>
+              <div id="skill-list" class="skill-list"></div>
+            </section>
+          </aside>
+
+          <div class="middle-column">
+            <section class="panel combat-panel" aria-labelledby="combat-heading">
+              <div class="section-heading"><div><p class="eyebrow">IN THE THICK OF IT</p><h2 id="combat-heading">Combat & endurance</h2></div><span class="heading-mark">03</span></div>
+              <div class="combat-stats">
+                <label class="stat-box"><span>ARMOR CLASS</span><input id="armor-class" type="number" min="0" max="99" value="10" aria-label="Armor class"></label>
+                <div class="stat-box initiative-stat"><span>INITIATIVE</span><output id="initiative">+0</output><button class="roll-button" type="button" data-roll-initiative>Roll</button></div>
+                <label class="stat-box"><span>SPEED</span><span class="unit-input"><input id="speed" type="number" min="0" max="999" value="30" aria-label="Speed"><small>ft</small></span></label>
+              </div>
+              <div class="hp-block">
+                <div class="hp-head"><div><span class="eyebrow">HIT POINTS</span><strong><input id="current-hp" type="number" min="0" value="10" aria-label="Current hit points"><i>/</i><input id="max-hp" type="number" min="1" value="10" aria-label="Maximum hit points"></strong></div><label class="hit-die-field"><span>HIT DIE</span><select id="hit-die" aria-label="Hit die"><option>d4</option><option>d6</option><option>d8</option><option>d10</option><option selected>d12</option><option>d20</option><option>d100</option></select></label></div>
+                <div class="hp-track"><span id="hp-track-fill"></span></div>
+                <div class="hp-foot"><span>Current / maximum</span><span id="hp-percent">100%</span></div>
+              </div>
+              <div class="resource-row">
+                <label class="resource-name"><span>CLASS RESOURCE</span><input id="resource-name" type="text" placeholder="Rage, ki, focus..." maxlength="40"></label>
+                <label><span>USED</span><input id="resource-current" type="number" min="0" value="0" aria-label="Resources used"></label>
+                <label><span>MAX</span><input id="resource-max" type="number" min="0" value="0" aria-label="Maximum resources"></label>
+              </div>
+              <div class="combat-extras">
+                <label class="inspiration-toggle"><input id="inspiration" type="checkbox"><span>INSPIRATION</span></label>
+                <section class="death-saves" aria-label="Death saves">
+                  <div class="death-save-heading"><span>DEATH SAVES</span><button id="death-save-roll" class="text-button" type="button">Roll d20</button></div>
+                  <div class="death-save-track">
+                    <div class="death-save-group"><span>SUCCESS</span><div id="death-successes" class="death-save-pips"></div></div>
+                    <div class="death-save-group"><span>FAILURE</span><div id="death-failures" class="death-save-pips"></div></div>
+                  </div>
+                  <p id="death-save-status" class="death-save-status" aria-live="polite">Track successes and failures while at 0 HP.</p>
+                </section>
+              </div>
+            </section>
+
+            <section class="panel notes-panel" aria-labelledby="notes-heading">
+              <div class="section-heading"><div><p class="eyebrow">MARGIN NOTES</p><h2 id="notes-heading">Features & equipment</h2></div><span class="heading-mark">04</span></div>
+              <label class="notes-label" for="features-input">CLASS FEATURES, TRAITS, EQUIPMENT</label>
+              <div id="class-feature-list" class="progression-list"></div>
+              <div id="feat-list" class="progression-list feat-list"></div>
+              <textarea id="features-input" rows="5" placeholder="Record features, traits, gear, and other details..."></textarea>
+              <div class="notes-footer"><span>Personal notes stay on this device.</span><button id="clear-sheet" class="text-button" type="button">Clear sheet</button></div>
+            </section>
+
+            <section id="spellbook" class="panel spell-panel" aria-labelledby="spell-heading">
+              <div class="section-heading"><div><p class="eyebrow">INCANTATIONS & RITUALS</p><h2 id="spell-heading">Spellbook</h2></div><a class="mini-link" href="https://5e.tools/spells.html" target="_blank" rel="noopener noreferrer" title="Browse spells on 5e.tools">OPEN 5E.TOOLS &#8599;</a></div>
+              <div class="spell-meta">
+                <label><span>SPELLCASTING ABILITY</span><select id="spell-ability"><option value="">None</option><option value="int">Intelligence</option><option value="wis">Wisdom</option><option value="cha">Charisma</option></select></label>
+                <label><span>SAVE DC</span><output id="spell-dc">--</output></label>
+                <label><span>ATTACK BONUS</span><output id="spell-attack">--</output></label>
+              </div>
+              <div class="spell-slot-grid" id="spell-slots"></div>
+              <div class="spell-list-heading"><span>KNOWN SPELLS</span><div class="picker-actions"><button id="browse-spells" class="text-button" type="button">Browse catalog</button><button id="add-spell" class="text-button" type="button">+ Add manually</button></div></div>
+              <div id="spell-list" class="spell-list"><p class="empty-state">No spells recorded yet.</p></div>
+            </section>
+
+            <section id="inventory" class="panel inventory-panel" aria-labelledby="inventory-heading">
+              <div class="section-heading"><div><p class="eyebrow">PACK & POSSESSIONS</p><h2 id="inventory-heading">Inventory</h2></div><span class="heading-mark">06</span></div>
+              <div class="inventory-summary"><span id="inventory-count">0 items</span><span id="inventory-weight">0 lb</span></div>
+              <div id="inventory-list" class="inventory-list"><p class="empty-state">No equipment recorded yet.</p></div>
+              <div class="inventory-actions"><button id="browse-items" class="button button-olive" type="button">Search items</button><button id="add-item" class="button button-quiet" type="button">Add manually</button></div>
+            </section>
+          </div>
+
+          <aside class="right-column">
+            <section class="panel reference-panel" id="references" aria-labelledby="reference-heading">
+              <div class="section-heading"><div><p class="eyebrow">OPEN REFERENCE</p><h2 id="reference-heading">5e.tools index</h2></div><span class="heading-mark">&#8599;</span></div>
+              <p class="reference-intro">Browse the live 5th Edition compendium. Entries open on 5e.tools.</p>
+              <div class="reference-links">
+                <a href="https://5e.tools/classes.html" target="_blank" rel="noopener noreferrer"><span class="reference-icon">I</span><span><strong>Classes</strong><small>Features & progression</small></span><b>&#8599;</b></a>
+                <a href="https://5e.tools/races.html" target="_blank" rel="noopener noreferrer"><span class="reference-icon">II</span><span><strong>Races</strong><small>Ancestries & traits</small></span><b>&#8599;</b></a>
+                <a href="https://5e.tools/spells.html" target="_blank" rel="noopener noreferrer"><span class="reference-icon">III</span><span><strong>Spells</strong><small>Search the spell list</small></span><b>&#8599;</b></a>
+                <a href="https://5e.tools/items.html" target="_blank" rel="noopener noreferrer"><span class="reference-icon">IV</span><span><strong>Items</strong><small>Equipment & magic items</small></span><b>&#8599;</b></a>
+                <a href="https://5e.tools/bestiary.html" target="_blank" rel="noopener noreferrer"><span class="reference-icon">V</span><span><strong>Bestiary</strong><small>Monster stat blocks</small></span><b>&#8599;</b></a>
+              </div>
+              <p class="reference-note">Reference pages are provided by 5e.tools. This editor stores your own sheet data; it does not copy catalog content.</p>
+            </section>
+
+            <section class="panel monster-panel" aria-labelledby="monster-heading">
+              <div class="section-heading"><div><p class="eyebrow">BORROW A BLUEPRINT</p><h2 id="monster-heading">Monster ancestry</h2></div><span class="heading-mark">05</span></div>
+              <p class="monster-intro">Choose a monster from 5e.tools or paste a stat block to set your ancestry, ability scores, armor class, hit points, and speed.</p>
+              <label class="dialog-field"><span>MONSTER SOURCEBOOK</span><select id="monster-source-select"><option value="">Loading monster sources...</option></select></label>
+              <label class="dialog-field"><span>MONSTER</span><select id="monster-select" disabled><option value="">Choose a sourcebook first</option></select></label>
+              <label class="notes-label" for="monster-input">PASTED STAT BLOCK</label>
+              <textarea id="monster-input" rows="7" placeholder="Example:&#10;Ogre&#10;Large giant, chaotic evil&#10;Armor Class 11 (hide armor)&#10;Hit Points 59 (7d10 + 21)&#10;Speed 40 ft.&#10;STR 19 (+4) DEX 8 (-1) CON 16 (+3) INT 5 (-3) WIS 7 (-2) CHA 7 (-2)"></textarea>
+              <button id="apply-monster" class="button button-olive apply-monster" type="button">Use as ancestry & character base <span aria-hidden="true">&rarr;</span></button>
+              <p id="monster-status" class="monster-status" aria-live="polite">Text is parsed in your browser and stays on this device.</p>
+              <div id="monster-source" class="monster-source" hidden></div>
+            </section>
+          </aside>
+        </div>
+        <footer class="page-footer"><span>FIELDNOTES <i>&middot;</i> CHARACTER LEDGER</span><span>LOCAL SHEET <b>&#9679;</b></span></footer>
+      </div>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="spell-dialog" class="spell-dialog">
+    <form method="dialog" id="spell-form">
+      <div class="dialog-header"><div><p class="eyebrow">SPELLBOOK ENTRY</p><h2>Add a spell</h2></div><button class="icon-button" value="cancel" aria-label="Close dialog">&times;</button></div>
+      <label class="dialog-field"><span>NAME</span><input id="spell-name" required maxlength="80" placeholder="Spell name"></label>
+      <div class="dialog-row"><label class="dialog-field"><span>LEVEL</span><select id="spell-level"><option value="0">Cantrip</option><option value="1">1st</option><option value="2">2nd</option><option value="3">3rd</option><option value="4">4th</option><option value="5">5th</option><option value="6">6th</option><option value="7">7th</option><option value="8">8th</option><option value="9">9th</option></select></label><label class="dialog-field"><span>PREPARED</span><select id="spell-prepared"><option value="true">Yes</option><option value="false">No</option></select></label></div>
+      <label class="dialog-field"><span>NOTES</span><input id="spell-notes" maxlength="120" placeholder="Range, components, or reminder"></label>
+      <div class="dialog-actions"><button class="button button-quiet" value="cancel">Cancel</button><button class="button button-ink" id="save-spell" value="default">Add to spellbook</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="item-dialog" class="spell-dialog">
+    <form method="dialog" id="item-form">
+      <div class="dialog-header"><div><p class="eyebrow">INVENTORY ENTRY</p><h2>Add equipment</h2></div><button class="icon-button" value="cancel" aria-label="Close dialog">&times;</button></div>
+      <label class="dialog-field"><span>NAME</span><input id="item-name" required maxlength="80" placeholder="Item name"></label>
+      <div class="dialog-row"><label class="dialog-field"><span>QUANTITY</span><input id="item-quantity" type="number" min="1" max="999" value="1"></label><label class="dialog-field"><span>WEIGHT (LB)</span><input id="item-weight" type="number" min="0" max="9999" step="0.1" value="0"></label></div>
+      <label class="dialog-field"><span>NOTES</span><input id="item-notes" maxlength="120" placeholder="Type, rarity, or reminder"></label>
+      <div class="dialog-actions"><button class="button button-quiet" value="cancel">Cancel</button><button class="button button-ink" id="save-item" value="default">Add to inventory</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="catalog-dialog" class="catalog-dialog">
+    <div class="dialog-header"><div><p class="eyebrow">5ETOOLS SOURCE DATA</p><h2 id="catalog-title">Browse catalog</h2></div><button class="icon-button" id="catalog-close" type="button" aria-label="Close catalog">&times;</button></div>
+    <div class="catalog-tabs" role="group" aria-label="Catalog type"><button class="catalog-tab active" type="button" data-catalog-kind="spells">Spells</button><button class="catalog-tab" type="button" data-catalog-kind="items">Equipment</button></div>
+    <div class="catalog-tools"><label class="catalog-search"><span>SEARCH</span><input id="catalog-search" type="search" placeholder="Search spells and equipment" autocomplete="off"></label><label class="catalog-source"><span>BOOK</span><select id="catalog-source"><option value="">All sources</option></select></label></div>
+    <p id="catalog-status" class="catalog-status" role="status" aria-live="polite">Choose a catalog to load its options.</p>
+    <div id="catalog-results" class="catalog-results"><p class="empty-state">Catalog options appear here.</p></div>
+    <div class="catalog-footer"><span>Names and basic labels from 5e.tools, with a public source mirror fallback. Full references open on <a href="https://5e.tools/" target="_blank" rel="noopener noreferrer">5e.tools</a>.</span><div><button id="catalog-manual" class="button button-quiet" type="button">Add manually</button><button id="catalog-add" class="button button-ink" type="button" disabled>Add selected</button></div></div>
+  </dialog>
+
+  <dialog id="character-dialog" class="spell-dialog creation-dialog">
+    <form method="dialog" id="character-form">
+      <div class="dialog-header"><div><p class="eyebrow">NEW ADVENTURER</p><h2>Create a character</h2></div><button class="icon-button" value="cancel" aria-label="Close dialog">&times;</button></div>
+      <div class="creation-steps" aria-label="Character creation steps"><span class="creation-step active" data-create-indicator="identity"><b>01</b> Identity</span><span class="creation-step" data-create-indicator="abilities"><b>02</b> Abilities</span></div>
+      <section class="creation-panel" data-create-panel="identity">
+        <p class="creation-kicker">FIRST, THE ADVENTURER</p><h3 class="creation-title">Who steps into the story?</h3>
+        <label class="dialog-field"><span>CHARACTER NAME</span><input id="new-character-name" required maxlength="60" placeholder="Name your adventurer"></label>
+        <div class="dialog-row"><label class="dialog-field"><span>CLASS</span><select id="new-character-class" required><option value="">Loading classes...</option></select></label><label class="dialog-field"><span>RACE</span><select id="new-character-race" required><option value="">Loading races...</option></select></label></div>
+        <label class="dialog-field"><span>SUBCLASS / PATH (OPTIONAL)</span><select id="new-character-subclass"><option value="">Choose a class first</option></select></label>
+        <div class="dialog-row"><label class="dialog-field"><span>STARTING LEVEL</span><input id="new-character-level" type="number" min="1" max="20" value="1"></label><p class="creation-note level-start-note">Starting above level 1 opens each earned feature and ASI as you advance.</p></div>
+        <div class="dialog-actions"><button class="button button-quiet" value="cancel">Cancel</button><button id="creation-next" class="button button-ink" type="button">Set ability scores <span aria-hidden="true">&#8594;</span></button></div>
+      </section>
+      <section class="creation-panel" data-create-panel="abilities" hidden>
+        <p class="creation-kicker">MAKE THE NUMBERS YOURS</p><h3 class="creation-title">Ability scores</h3>
+        <div id="creation-scores" class="creation-scores"></div>
+        <p class="creation-note">Modifiers update as you edit. Formula: floor((score - 10) / 2). Scores above 30 are supported.</p>
+        <div class="creation-review"><span>ADVENTURER</span><strong id="creation-review-name">Unnamed</strong><small id="creation-review-class">Choose a class and race</small></div>
+        <div class="dialog-actions"><button id="creation-back" class="button button-quiet" type="button">Back</button><button class="button button-ink" id="save-character" value="default">Create character</button></div>
+      </section>
+    </form>
+  </dialog>
+
+  <dialog id="homebrew-dialog" class="spell-dialog creation-dialog">
+    <form method="dialog" id="homebrew-form">
+      <div class="dialog-header"><div><p class="eyebrow">YOUR ORIGINAL CONTENT</p><h2>Create homebrew option</h2></div><button class="icon-button" value="cancel" aria-label="Close dialog">&times;</button></div>
+      <label class="dialog-field"><span>OPTION TYPE</span><select id="homebrew-kind"><option value="spells">Spell</option><option value="items">Item</option><option value="monsters">Monster</option><option value="classes">Class</option><option value="races">Race</option></select></label>
+      <label class="dialog-field"><span>NAME</span><input id="homebrew-name" required maxlength="80" placeholder="Option name"></label>
+      <label class="dialog-field"><span>SUMMARY</span><input id="homebrew-summary" maxlength="180" placeholder="Short description or role"></label>
+      <label class="dialog-field"><span>DETAILS (OPTIONAL JSON)</span><textarea id="homebrew-details" rows="6" placeholder='{"level": 1, "school": "Evocation"}'></textarea></label>
+      <p id="homebrew-error" class="form-error" aria-live="polite"></p>
+      <div class="dialog-actions"><button class="button button-quiet" value="cancel">Cancel</button><button class="button button-ink" id="save-homebrew" value="default">Save homebrew file</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="level-up-dialog" class="spell-dialog level-up-dialog">
+    <form method="dialog" id="level-up-form">
+      <div class="dialog-header"><div><p class="eyebrow">CLASS PROGRESSION</p><h2 id="level-up-title">Level up</h2></div><span class="level-up-badge" id="level-up-badge"></span></div>
+      <p class="level-up-summary" id="level-up-summary"></p>
+      <div id="level-up-feature-list" class="level-up-feature-list"></div>
+      <label class="dialog-field"><span>ADD A FEATURE OR LEVEL-UP NOTE (OPTIONAL)</span><input id="level-feature-note" maxlength="160" placeholder="Record a subclass choice or advancement note"></label>
+      <section id="asi-panel" class="asi-panel" hidden>
+        <div class="creation-step-label">ABILITY SCORE IMPROVEMENT OR FEAT</div>
+        <label class="dialog-field"><span>CHOOSE YOUR ADVANCEMENT</span><select id="level-up-choice"><option value="ability">Ability score improvement</option><option value="feat">Choose a feat</option></select></label>
+        <div id="ability-choice-panel">
+          <label class="dialog-field"><span>IMPROVEMENT</span><select id="asi-mode"><option value="two">+2 to one ability</option><option value="split">+1 to two abilities</option></select></label>
+          <div class="dialog-row"><label class="dialog-field"><span>FIRST ABILITY</span><select id="asi-first"></select></label><label class="dialog-field" id="asi-second-field"><span>SECOND ABILITY</span><select id="asi-second"></select></label></div>
+        </div>
+        <div id="feat-choice-panel" hidden>
+          <label class="dialog-field"><span>SEARCH FEATS</span><input id="feat-search" type="search" placeholder="Type to filter feats"></label>
+          <label class="dialog-field"><span>FEAT</span><select id="level-up-feat"></select></label>
+          <p id="feat-status" class="creation-note"></p>
+        </div>
+      </section>
+      <p id="level-up-warning" class="creation-note" hidden></p>
+      <div class="dialog-actions"><button class="button button-ink" id="apply-level-up" value="default">Apply level</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="settings-dialog" class="spell-dialog settings-dialog">
+    <div class="dialog-header"><div><p class="eyebrow">PERSONALIZE YOUR DESK</p><h2>Appearance settings</h2></div><button class="icon-button" id="settings-close" type="button" aria-label="Close settings">&times;</button></div>
+    <p class="settings-intro">Choose a palette for the archive, sheet, and reference shelf. Changes save in this browser.</p>
+    <div class="theme-presets" role="group" aria-label="Color presets"><button class="theme-preset active" data-theme-preset="woodland" type="button"><i></i><span>Woodland</span></button><button class="theme-preset" data-theme-preset="night" type="button"><i></i><span>Moss & stone</span></button><button class="theme-preset" data-theme-preset="ember" type="button"><i></i><span>Emberwood</span></button></div>
+    <div class="theme-color-grid">
+      <label class="theme-color"><span>PAGE</span><input type="color" data-theme-color="paper" aria-label="Page background color"></label>
+      <label class="theme-color"><span>PANELS</span><input type="color" data-theme-color="white" aria-label="Panel background color"></label>
+      <label class="theme-color"><span>PRIMARY</span><input type="color" data-theme-color="forest" aria-label="Primary color"></label>
+      <label class="theme-color"><span>ACCENT</span><input type="color" data-theme-color="olive" aria-label="Accent color"></label>
+      <label class="theme-color"><span>HIGHLIGHT</span><input type="color" data-theme-color="rust" aria-label="Highlight color"></label>
+      <label class="theme-color"><span>TEXT</span><input type="color" data-theme-color="ink" aria-label="Text color"></label>
+    </div>
+    <div class="theme-preview"><span>PREVIEW</span><strong>Character archive</strong><i></i><b>Level up</b></div>
+    <div class="dialog-actions"><button id="theme-reset" class="button button-quiet" type="button">Reset palette</button><button id="settings-done" class="button button-ink" type="button">Done</button></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <section id="roll-tray" class="roll-tray" aria-live="polite" aria-atomic="true" hidden>
+    <div><span class="roll-tray-label">LAST ROLL</span><button id="dismiss-roll" class="roll-dismiss" type="button" aria-label="Dismiss last roll">&times;</button></div>
+    <strong id="roll-result">d20 · --</strong>
+    <span id="roll-breakdown"></span>
+  </section>
+</body>
+</html>
